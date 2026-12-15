@@ -454,6 +454,7 @@
         h2{font-size:1.38rem}
         .wrap{padding:0 14px}
       }
+.side-group{margin:4px 0}.side-group>summary{cursor:pointer;list-style:none;padding:8px 10px;font-weight:700;border-radius:10px}.side-group>summary::-webkit-details-marker{display:none}.side-group>summary::after{content:"▸";float:right}.side-group[open]>summary::after{content:"▾"}.side-count{opacity:.6;font-size:12px;font-weight:600}
 </style>
   </head>
   <body>
@@ -510,13 +511,13 @@
         <a href="#/agreement">Sign-Up Agreement</a>
         <div class="side-group">Programs & Scholarships</div>
         <a href="#/programs">Programs</a>
-        <a href="#/program-stop" class="sub">Stop the Violence — Fallen Soldiers</a>
+        <details class="side-group"><summary>Watch <span class="side-count">3</span></summary><a href="#/program-stop" class="sub">Stop the Violence — Fallen Soldiers</a>
         <a href="#/program-wins" class="sub">Everybody Wins — Autism Awareness</a>
         <a href="#/program-dominion" class="sub">320 Steppers — Channel Track</a>
-        <a href="#/scholarships">Scholarships</a>
+        </details><a href="#/scholarships">Scholarships</a>
         <a href="#/dominion-scholarships" class="sub">The Dominion Multimedia Scholarships</a>
         <a href="#/activities">Activities & Credits</a>
-        <a href="#/activity/watch-video" class="sub">Watch a 320 Steppers video</a>
+        <details class="side-group"><summary>Activities <span class="side-count">14</span></summary><a href="#/activity/watch-video" class="sub">Watch a 320 Steppers video</a>
         <a href="#/activity/comment" class="sub">Comment with encouragement</a>
         <a href="#/activity/rate-apps" class="sub">Rate the family apps</a>
         <a href="#/activity/post-program" class="sub">Post the program</a>
@@ -530,7 +531,7 @@
         <a href="#/activity/ibotta-fetch" class="sub">Join Ibotta / Fetch — cashback</a>
         <a href="#/activity/sofi-open" class="sub">Open your SoFi accounts — first time</a>
         <a href="#/activity/sofi-crypto" class="sub">Load $25 into SoFi crypto</a>
-        <div class="side-group">Sponsor & Donate</div>
+        </details><div class="side-group">Sponsor & Donate</div>
         <a href="#/give">Sponsor & Donate</a>
         <a href="#/donate" class="sub">Donate — SoFi to SoFi</a>
         <a href="#/alonde">Alonde — Quarter-Finalist</a>
@@ -543,19 +544,19 @@
         <div class="side-group">Watch & Photos</div>
         <a href="#/watch">Watch — Videos (Members)</a>
         <a href="#/photos">Photos</a>
-        <a href="#/photos-team" class="sub">Photos — The Team</a>
+        <details class="side-group"><summary>Photos <span class="side-count">3</span></summary><a href="#/photos-team" class="sub">Photos — The Team</a>
         <a href="#/photos-events" class="sub">Photos — The Events</a>
         <a href="#/photos-record" class="sub">Photos — The Record</a>
-        <div class="side-group">Her Story</div>
+        </details><div class="side-group">Her Story</div>
         <a href="#/story">Her Story</a>
-        <a href="#/story-march20" class="sub">The Day That Changed Everything — March 20</a>
+        <details class="side-group"><summary>Her Story <span class="side-count">7</span></summary><a href="#/story-march20" class="sub">The Day That Changed Everything — March 20</a>
         <a href="#/story-mentoring" class="sub">Mentoring First, Dance Second</a>
         <a href="#/story-frontpage" class="sub">The Front Page — Houston Home Journal</a>
         <a href="#/story-calendar" class="sub">A Calendar That Brings a Community Together</a>
         <a href="#/story-talladega" class="sub">Everybody Wins — and Then, Talladega</a>
         <a href="#/story-channel" class="sub">Her Own Channel, Her Own Platform</a>
         <a href="#/story-record" class="sub">What the Record Shows</a>
-        <div class="side-group">Connect</div>
+        </details><div class="side-group">Connect</div>
         <a href="#/community">Community & Studio</a>
         <a href="#/connect">Connect — Text · Voice · Live</a>
         <a href="#/call">Call — Dial & Talk</a>
@@ -3061,7 +3062,7 @@
         }
         document.body.className += (document.body.className ? " " : "") + "routed";
         window.addEventListener("hashchange", showView);
-        showView();
+        setTimeout(showView, 0);
         function go(view, section){
           var h = "#/" + view + (section ? "/" + section : "");
           if (window.location.hash === h) showView(); else window.location.hash = h;

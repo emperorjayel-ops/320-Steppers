@@ -394,7 +394,7 @@
       .spot-cal .cd.live{border-color:var(--gold-bright);background:rgba(201,162,39,.16)}
       .spot-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
       .spotlight .fineprint{color:#cdbdee;margin-top:16px}
-      .spotlight a{color:var(--gold-bright)}
+      .spotlight a:not(.btn){color:var(--gold-bright)}
 
       /* sponsor levels table */
       .levels{width:100%;border-collapse:collapse;margin:12px 0 6px;font-size:.94rem}
@@ -454,9 +454,8 @@
         h2{font-size:1.38rem}
         .wrap{padding:0 14px}
       }
-.side-group{margin:4px 0}.side-group>summary{cursor:pointer;list-style:none;padding:8px 10px;font-weight:700;border-radius:10px}.side-group>summary::-webkit-details-marker{display:none}.side-group>summary::after{content:"▸";float:right}.side-group[open]>summary::after{content:"▾"}.side-count{opacity:.6;font-size:12px;font-weight:600}
 </style>
-  <style id="ops-pass3-fit">.topnav{max-width:100%;min-width:0;justify-content:flex-end}.topnav a{white-space:nowrap}header .topbar-in,.topbar-in{flex-wrap:wrap;min-width:0;max-width:100%}body{overflow-x:hidden}</style><style id="ops-pass4-menu">.topnav > a[data-nav="photos"],.topnav > a[data-nav="story"]{display:none!important}#pages-panel.pages-panel{width:min(92vw,400px);max-height:72vh;overflow:auto;display:grid!important;grid-template-columns:1fr!important;gap:6px;padding:10px}.pp-group{display:flex;flex-direction:column}.pp-h{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.7;padding:8px 10px 4px;font-weight:700}.pages-panel a{display:block;padding:10px 12px;min-height:40px;border-radius:10px;text-decoration:none;color:inherit}@media (min-width:900px){#pages-panel.pages-panel{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px 18px;width:min(94vw,860px);max-height:none;flex-direction:initial}}</style></head>
+  </head>
   <body>
     <header class="topbar">
       <div class="wrap topbar-in">
@@ -471,7 +470,28 @@
           <a href="#/watch" data-nav="watch">▶ Watch</a>
           <a href="#/story" data-nav="story">Her Story</a>
           <a href="#/scholarships" data-nav="scholarships">Scholarships</a>
-          <div class="pages-menu"><button class="btn btn-ghost menu-btn" id="pages-btn" type="button" aria-haspopup="true" aria-label="Open the list of pages">Pages ▾</button><div class="pages-panel" id="pages-panel" role="menu"><div class="pp-group"><div class="pp-h">Programs & events</div><a href="#/programs">Programs</a><a href="#/scholarships">Scholarships</a><a href="#/activities">Activities & Credits</a><a href="#/events">Events & Tickets</a><a href="#/photos">Photos</a><a href="#/story">Her Story</a></div><div class="pp-group"><div class="pp-h">Watch & community</div><a href="#/watch">Watch (Members)</a><a href="#/community">Community & Studio</a><a href="#/call">Call</a><a href="#/connect">Connect</a><a href="#/tutorial">Tutorial</a></div><div class="pp-group"><div class="pp-h">Join & help</div><a href="#/membership">Membership — Join Free</a><a href="#/apply">Apply Free</a><a href="#/how">How It Works</a><a href="#/faq">Questions</a><a href="#/agreement">Sign-Up Agreement</a><a href="#/download">Get the App</a><a href="#/give">Sponsor & Donate</a><a href="#/home">Home</a></div></div></div>
+          <div class="pages-menu"><button class="btn btn-ghost menu-btn" id="pages-btn" type="button" aria-haspopup="true" aria-label="Open the list of pages">Pages ▾</button><div class="pages-panel" id="pages-panel" role="menu">
+            <a href="#/home">Home</a>
+            <a href="#/programs">Programs</a>
+            <a href="#/scholarships">Scholarships</a>
+            <a href="#/activities">Activities & Credits</a>
+            <a href="#/give">Sponsor & Donate</a>
+            <a href="#/events">Events & Tickets</a>
+            <a href="#/tartarian">Tartarian Trade Show</a>
+            <a href="#/watch">Watch (Members)</a>
+            <a href="#/photos">Photos</a>
+            <a href="#/story">Her Story</a>
+            <a href="#/call">Call</a>
+            <a href="#/connect">Connect</a>
+            <a href="#/community">Community & Studio</a>
+            <a href="#/tutorial">Tutorial</a>
+            <a href="#/how">How It Works</a>
+            <a href="#/membership">Membership — Join Free</a>
+            <a href="#/apply">Apply Free</a>
+            <a href="#/faq">Questions</a>
+            <a href="#/agreement">Sign-Up Agreement</a>
+            <a href="#/download">Get the App</a>
+          </div></div>
           <a class="btn btn-gold cta" href="#/membership" data-nav="membership" style="min-height:48px;padding:10px 18px">Join — Free</a>
           <a class="btn btn-plum cta" href="#/give" data-nav="give" style="min-height:48px;padding:10px 18px">Donate</a>
         </nav>
@@ -491,13 +511,13 @@
         <a href="#/agreement">Sign-Up Agreement</a>
         <div class="side-group">Programs & Scholarships</div>
         <a href="#/programs">Programs</a>
-        <details class="side-group"><summary>Watch <span class="side-count">3</span></summary><a href="#/program-stop" class="sub">Stop the Violence — Fallen Soldiers</a>
+        <a href="#/program-stop" class="sub">Stop the Violence — Fallen Soldiers</a>
         <a href="#/program-wins" class="sub">Everybody Wins — Autism Awareness</a>
         <a href="#/program-dominion" class="sub">320 Steppers — Channel Track</a>
-        </details><a href="#/scholarships">Scholarships</a>
+        <a href="#/scholarships">Scholarships</a>
         <a href="#/dominion-scholarships" class="sub">The Dominion Multimedia Scholarships</a>
         <a href="#/activities">Activities & Credits</a>
-        <details class="side-group"><summary>Activities <span class="side-count">14</span></summary><a href="#/activity/watch-video" class="sub">Watch a 320 Steppers video</a>
+        <a href="#/activity/watch-video" class="sub">Watch a 320 Steppers video</a>
         <a href="#/activity/comment" class="sub">Comment with encouragement</a>
         <a href="#/activity/rate-apps" class="sub">Rate the family apps</a>
         <a href="#/activity/post-program" class="sub">Post the program</a>
@@ -511,32 +531,33 @@
         <a href="#/activity/ibotta-fetch" class="sub">Join Ibotta / Fetch — cashback</a>
         <a href="#/activity/sofi-open" class="sub">Open your SoFi accounts — first time</a>
         <a href="#/activity/sofi-crypto" class="sub">Load $25 into SoFi crypto</a>
-        </details><div class="side-group">Sponsor & Donate</div>
+        <div class="side-group">Sponsor & Donate</div>
         <a href="#/give">Sponsor & Donate</a>
         <a href="#/donate" class="sub">Donate — SoFi to SoFi</a>
-        <a href="#/alonde">Alonde — Quarter-Finalist</a>
+        <a href="#/alonde">Alonde — Feeding the Homeless</a>
         <a href="#/promote">Spread the Word</a>
         <a href="#/sofi-cash">SoFi Rewards → Cash</a>
         <div class="side-group">Events</div>
         <a href="#/events">Events & Tickets</a>
         <a href="#/events-season" class="sub">Her Season Events</a>
         <a href="#/vendor">Vendor Sign Up</a>
+        <a href="#/tartarian" class="sub">Tartarian World Market Trade Show</a>
         <div class="side-group">Watch & Photos</div>
         <a href="#/watch">Watch — Videos (Members)</a>
         <a href="#/photos">Photos</a>
-        <details class="side-group"><summary>Photos <span class="side-count">3</span></summary><a href="#/photos-team" class="sub">Photos — The Team</a>
+        <a href="#/photos-team" class="sub">Photos — The Team</a>
         <a href="#/photos-events" class="sub">Photos — The Events</a>
         <a href="#/photos-record" class="sub">Photos — The Record</a>
-        </details><div class="side-group">Her Story</div>
+        <div class="side-group">Her Story</div>
         <a href="#/story">Her Story</a>
-        <details class="side-group"><summary>Her Story <span class="side-count">7</span></summary><a href="#/story-march20" class="sub">The Day That Changed Everything — March 20</a>
+        <a href="#/story-march20" class="sub">The Day That Changed Everything — March 20</a>
         <a href="#/story-mentoring" class="sub">Mentoring First, Dance Second</a>
         <a href="#/story-frontpage" class="sub">The Front Page — Houston Home Journal</a>
         <a href="#/story-calendar" class="sub">A Calendar That Brings a Community Together</a>
         <a href="#/story-talladega" class="sub">Everybody Wins — and Then, Talladega</a>
         <a href="#/story-channel" class="sub">Her Own Channel, Her Own Platform</a>
         <a href="#/story-record" class="sub">What the Record Shows</a>
-        </details><div class="side-group">Connect</div>
+        <div class="side-group">Connect</div>
         <a href="#/community">Community & Studio</a>
         <a href="#/connect">Connect — Text · Voice · Live</a>
         <a href="#/call">Call — Dial & Talk</a>
@@ -571,7 +592,7 @@
               <span>Children from anywhere</span>
               <span>Guardian sign-off for every child</span>
               <span>Every activity pays — credits, SoFi cash, or both</span>
-              <span>★ Alonde is a Quarter-Finalist — vote free every day</span>
+              <span>★ Alonde feeds the homeless — hamburgers, hot dogs &amp; blankets</span>
             </div>
           </div>
           <div class="hero-photo">
@@ -590,7 +611,7 @@
             <p>New here? Start with the <a href="#/tutorial"><strong>Tutorial — How to Find Everything</strong></a>: it walks you through the whole app, step by step. Otherwise, tap a card and go straight to the one thing you came for.</p>
           </div>
           <div class="apps-grid">
-            <div class="app-card"><h3>★ Alonde — Quarter-Finalist</h3><p>Coach Shaky&rsquo;s daughter is one of 25 kids left in the first-ever KIDZ BOP Next Rising Star. Quarter-Finals voting is live through December 17 — vote free once a day, come to a free rally, or sponsor her campaign.</p><a class="btn btn-gold" href="#/alonde" style="align-self:flex-start">See Alonde&rsquo;s Spotlight</a></div>
+            <div class="app-card"><h3>★ Alonde — Feeding the Homeless</h3><p>Coach Shaky&rsquo;s daughter feeds the homeless through 320 Steppers — hamburgers and hot dogs, and a warm blanket to take along. See her program, and donate to keep it going.</p><a class="btn btn-gold" href="#/alonde" style="align-self:flex-start">See Alonde&rsquo;s Spotlight</a></div>
             <div class="app-card"><h3>★ Become a Member — Free</h3><p>Step 1 for everything. Sign up free, start as a Silver member, and see the ladder — Silver → Gold → Platinum → Diamond → Elite → VIP Elite — with the perk at every level.</p><a class="btn btn-gold" href="#/membership" style="align-self:flex-start">Sign Up &amp; See the Levels</a></div>
             <div class="app-card"><h3>✦ Tutorial — How to Find Everything</h3><p>First time here? This short guide walks you, step by step, to every part of the app — membership, activities, sponsoring, donations, tickets, the studio, and help.</p><a class="btn btn-plum" href="#/tutorial" style="align-self:flex-start">Open the Tutorial</a></div>
             <div class="app-card"><h3>How It Works</h3><p>The free path, step by step: sign up, open your SoFi accounts, do activities, put credits to work — and the difference between credits and real money.</p><a class="btn btn-ghost" href="#/how" style="align-self:flex-start">See How It Works</a></div>
@@ -740,7 +761,7 @@
             </div>
             <div class="app-card"><h3>Donate to a child&rsquo;s cause — a real payment, SoFi to SoFi</h3><p>Donations are real money, sent SoFi to SoFi — never credits. Pick your cause and give on its own page.</p><a class="btn btn-plum" href="#/donate" style="align-self:flex-start">Open the Donate Page</a></div>
           </div>
-          <div class="app-card"><h3>Sponsor Alonde Hylton — Quarter-Finalist, KIDZ BOP Next Rising Star</h3><p>Her spotlight, her campaign, and how to sponsor her — all on her own page.</p><a class="btn btn-plum" href="#/alonde" style="align-self:flex-start">See Alonde&rsquo;s Page</a></div>
+          <div class="app-card"><h3>Donate to Alonde Hylton — Feeding the Homeless</h3><p>Her spotlight, her feeding-the-homeless and blanket program, and how to donate to it — all on her own page.</p><a class="btn btn-plum" href="#/alonde" style="align-self:flex-start">See Alonde&rsquo;s Page</a></div>
         </div>
       </section>
     </div>
@@ -757,7 +778,7 @@
               <p>Donations are <strong>not credits</strong>. A donation is a real payment you send <strong>SoFi to SoFi</strong> — from your SoFi account to the program&rsquo;s SoFi — toward any of the children&rsquo;s causes below: <strong>uniforms, trips, dance shoes, practice gear, costumes, entry fees, transportation, snacks and meals, school supplies, prom outfits, sensory-friendly supplies, Christmas gifts, coats, and memorial plaques</strong>. The sending itself happens outside this app, SoFi to SoFi; record it here first so it is written to the program&rsquo;s record, and you can monitor it and verify the children actually received what you gave for. Donors receive a letter of appreciation signed by the children.</p>
               <div style="background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0">
                 <h4 style="margin:0 0 6px;font-size:1.02rem">How to send it — SoFi to SoFi</h4>
-                <p style="margin:0 0 8px">In your SoFi app, send to <strong>Traniece Porter</strong> at <strong>(478) 352-9749</strong> or <strong>Traneiceporter@yahoo.com</strong> — that phone number or email is how SoFi finds her. Record your donation here first, then send it there, and the two meet on the program&rsquo;s record.</p>
+                <p style="margin:0 0 8px">In your SoFi app, send to <strong>Traniece Porter</strong> at <strong><a href="tel:+14783529749">(478) 352-9749</a></strong> or <strong><a href="mailto:Traneiceporter@yahoo.com">Traneiceporter@yahoo.com</a></strong> — that phone number or email is how SoFi finds her. Record your donation here first, then send it there, and the two meet on the program&rsquo;s record.</p>
                 <p style="margin:0 0 8px"><strong>You earn first.</strong> Members earn real money by completing activities — the ask to donate comes after you have earned, never before. Giving is your choice, out of what you made.</p>
                 <p style="margin:0">Sitting on SoFi rewards points? <a href="#/sofi-cash"><strong>Turn your SoFi rewards into cash &rarr;</strong></a> — then your donation, your gas money, or your event ticket is already sitting in your account.</p>
               </div>
@@ -801,7 +822,7 @@
                 <button class="amt" type="button" data-amt="100" aria-pressed="false">$100</button>
               </div>
               <button class="btn btn-gold" id="donate-btn" type="button">Record My Donation</button>
-              <p class="fineprint" style="margin-top:10px">Recording takes nothing from your credit purse — credits are never used for donations. After you record it, send the payment from your SoFi app to Traniece Porter&rsquo;s SoFi — (478) 352-9749 or Traneiceporter@yahoo.com; that sending stays offline, outside this app.</p>
+              <p class="fineprint" style="margin-top:10px">Recording takes nothing from your credit purse — credits are never used for donations. After you record it, send the payment from your SoFi app to Traniece Porter&rsquo;s SoFi — <a href="tel:+14783529749">(478) 352-9749</a> or <a href="mailto:Traneiceporter@yahoo.com">Traneiceporter@yahoo.com</a>; that sending stays offline, outside this app.</p>
               <ul class="ledger" id="ledger" aria-live="polite"></ul>
               <div class="letter" id="letter">
                 <p style="margin:0 0 8px"><strong>A letter of appreciation</strong></p>
@@ -818,66 +839,59 @@
 <section class="spotlight" id="alonde" style="padding:52px 0">
         <div class="wrap spot-grid">
           <div class="spot-poster">
-            <img src="assets/alonde.jpg" alt="Coach Shaky's poster for her daughter: Our Diva Did It — Alonde, Quarter-Finalist, she won the Wildcard Round, with Alonde's photos and her voting page, nextrisingstar.org/2026/alonde-8840" />
+            <img src="assets/alonde.jpg" alt="Alonde Hylton, Coach Shaky's daughter, who feeds the homeless through 320 Steppers" />
           </div>
           <div>
-            <span class="tag">★ Quarter-Finalist · Voting Is Live Right Now</span>
-            <h2>Alonde did it. <span class="gold">Now let&rsquo;s keep her climbing.</span></h2>
-            <p>Traniece&rsquo;s daughter <strong>Alonde Hylton</strong> — singing and dancing since she was two — is a <strong>Quarter-Finalist in the very first KIDZ BOP Next Rising Star</strong>, the nationwide competition for kids ages 5 to 17, presented by <strong>Ciara and KIDZ BOP</strong> and run by Colossal for the charity DTCare. About <strong>1,000 kids started. Only 25 are left</strong> — and only the top 1 in each group moves on. Here is her climb:</p>
-            <div class="journey" aria-label="Alonde's climb through the competition">
-              <span class="jstep">#54</span><span class="jarr">→</span>
-              <span class="jstep">#12</span><span class="jarr">→</span>
-              <span class="jstep">#8</span><span class="jarr">→</span>
-              <span class="jstep">#5</span><span class="jarr">→</span>
-              <span class="jstep">#4</span><span class="jarr">→</span>
-              <span class="jstep">#3</span><span class="jarr">→</span>
-              <span class="jstep">#2</span><span class="jarr">→</span>
-              <span class="jstep win">Top 5 · Nov 26</span><span class="jarr">→</span>
-              <span class="jstep win">#2 Group Finals · Dec 3</span><span class="jarr">→</span>
-              <span class="jstep win">★ Won the Wildcard Round · Dec 4–6</span><span class="jarr">→</span>
-              <span class="jstep win">Quarter-Finalist</span>
+            <span class="tag">★ Feeding the Homeless · Hamburgers, Hot Dogs &amp; Blankets</span>
+            <h2>Alonde gives back. <span class="gold">Now let&rsquo;s keep her feeding.</span></h2>
+            <p>Traniece&rsquo;s daughter <strong>Alonde Hylton</strong> — singing and dancing since she was two, and a 320 Stepper since she was two — has a program of her own: <strong>feeding the homeless</strong>. At her feeding days, Alonde and the 320 Steppers serve <strong>hamburgers and hot dogs</strong> to neighbors in need — and hand out <strong>warm blankets</strong> to take along. Here is what her program puts in every hand:</p>
+            <div class="journey" aria-label="What Alonde's program serves">
+              <span class="jstep win">Hamburgers</span><span class="jarr">+</span>
+              <span class="jstep win">Hot Dogs</span><span class="jarr">+</span>
+              <span class="jstep win">Warm Blankets</span><span class="jarr">+</span>
+              <span class="jstep win">★ Served With Love</span>
             </div>
-            <div class="spot-cal" aria-label="Competition calendar">
-              <div class="cd live"><b>Quarter-Finals</b><span>Dec 7–17 · voting open now</span></div>
-              <div class="cd"><b>Semifinals</b><span>Dec 18–23</span></div>
-              <div class="cd"><b>Finals</b><span>Dec 24–30</span></div>
-              <div class="cd"><b>Winner Announced</b><span>By Jan 29, 2027</span></div>
+            <div class="spot-cal" aria-label="Alonde's program">
+              <div class="cd live"><b>Hot Food</b><span>Hamburgers &amp; hot dogs, served fresh</span></div>
+              <div class="cd"><b>Warm Blankets</b><span>One to take along, every feeding day</span></div>
+              <div class="cd"><b>For the Homeless</b><span>Neighbors in need, no questions asked</span></div>
+              <div class="cd"><b>Through 320 Steppers</b><span>Alonde&rsquo;s own program</span></div>
             </div>
-            <p>The prize is a package worth about <strong>$40,000</strong> — a $20,000 honorarium, the cover of <em>Popstar!</em> Magazine plus a page in <em>Rolling Stone</em>, a starring spot in a KIDZ BOP music video, and the 2027 <em>Popstar!</em> Awards in Los Angeles, travel included for Alonde and a chaperone. As a Quarter-Finalist she can also enter a 60-second talent video for the <strong>Critic&rsquo;s Pick</strong>, judged by <em>Popstar!</em>&rsquo;s editors. <strong>You can vote free once every day</strong> — and the rules say her own mother cannot buy donation votes for her, so every vote truly has to come from supporters like you.</p>
+            <p>Every feeding day runs on <strong>donations</strong> — the hamburgers, the hot dogs, the buns and fixings, and the blankets all come from people who give. <strong>Your donation goes straight to the food and the blankets</strong>, and Alonde&rsquo;s program reports what it served. Give once, and a neighbor eats — and sleeps warmer — because of you.</p>
             <div class="spot-actions">
-              <a class="btn btn-gold" href="https://nextrisingstar.org/2026/alonde-8840" target="_blank" rel="noopener">★ Vote Free for Alonde — Every Day</a>
-              <a class="btn btn-ghost" href="#/give" style="color:#fff;border-color:rgba(255,255,255,.45)">Sponsor Her Campaign</a>
-              <a class="btn btn-ghost" href="#/events" style="color:#fff;border-color:rgba(255,255,255,.45)">Come to a Free Rally</a>
+              <a class="btn btn-gold" href="#/donate">♥ Donate to Alonde — Help Feed the Homeless &amp; Give Blankets</a>
+              <a class="btn btn-ghost" href="#/give" style="color:#fff;border-color:rgba(255,255,255,.45)">Sponsor &amp; Donate</a>
+              <a class="btn btn-ghost" href="#/events" style="color:#fff;border-color:rgba(255,255,255,.45)">See the Events</a>
             </div>
-            <p class="fineprint">Two free community rallies celebrate her run — free hot dogs and hamburgers for everyone, and Channel 13 WMAZ will be there: <strong style="color:#fff">Wednesday, December 9, 6–8 PM</strong> at The Department Venues, 830 N. Houston, Warner Robins, and <strong style="color:#fff">Friday, December 11, 6–8 PM</strong> at The Community Center, Pineview. Full details on the <a href="#/events">Events page</a>. Every answer about the competition is on the <a href="#/faq">Questions page</a> — or tap <strong style="color:#fff">✦ Ask</strong> and the assistant will walk you straight to Alonde&rsquo;s page.</p>
+            <p class="fineprint">Alonde&rsquo;s feeding days are community days — free hamburgers and hot dogs for neighbors in need, and a blanket to take along. The next feeding day is posted on the <a href="#/events">Events page</a>. Every answer about her program is on the <a href="#/faq">Questions page</a> — or tap <strong style="color:#fff">✦ Ask</strong> and the assistant will walk you straight to Alonde&rsquo;s page.</p>
           </div>
         </div>
       </section>
       <div class="wrap">
         <section style="padding-top:26px">
 <div class="panel" style="margin-top:18px">
-            <span class="tag">★ A Campaign of Her Own</span>
-            <h3>Sponsor Alonde Hylton — Quarter-Finalist, KIDZ BOP Next Rising Star</h3>
-            <p>Coach Shaky&rsquo;s daughter Alonde is one of 25 children left in the first-ever KIDZ BOP Next Rising Star — and the competition&rsquo;s rules say <strong>her own mother cannot buy donation votes for her</strong>, so her advance depends on supporters. There are three ways to help, and the first one is free:</p>
-            <p><strong>1 · Vote free every day</strong> at <a href="https://nextrisingstar.org/2026/alonde-8840" target="_blank" rel="noopener"><strong>nextrisingstar.org/2026/alonde-8840</strong></a> — one free vote every 24 hours, through the Quarter-Finals on December 17.<br />
-            <strong>2 · Vote by donation</strong> on Alonde&rsquo;s page — packages of 10, 25, 50, 100, or 250 votes (adults 18+). Every donation vote is a tax-deductible gift straight to DTCare, the competition&rsquo;s 501(c)(3) charity, supporting the Why Not You Foundation.<br />
-            <strong>3 · Sponsor her campaign</strong> at a level below — it helps cover the community rallies, travel, and wardrobe, and every sponsor gets a personal thank-you from Alonde.</p>
+            <span class="tag">★ A Program of Her Own</span>
+            <h3>Donate to Alonde&rsquo;s Program — Feeding the Homeless</h3>
+            <p>Coach Shaky&rsquo;s daughter Alonde feeds the homeless through 320 Steppers — hamburgers and hot dogs served fresh, and a warm blanket for every neighbor who needs one. Her program runs on donations and helping hands. There are three ways to help:</p>
+            <p><strong>1 · Donate</strong> on the <a href="#/donate"><strong>Donate page</strong></a> — your gift buys the hamburgers, hot dogs, and blankets Alonde hands out.<br />
+            <strong>2 · Give food or blankets</strong> — drop off unopened food or new blankets for her next feeding day; call Coach Shaky first so the team is ready for you.<br />
+            <strong>3 · Sponsor her program</strong> at a level below — it helps cover feeding days all season long, and every sponsor gets a personal thank-you from Alonde.</p>
             <table class="levels">
               <thead><tr><th>Level</th><th>Amount</th><th>Recognition</th></tr></thead>
               <tbody>
-                <tr><td>Rising Star Supporter</td><td>$25</td><td>Your name in Alonde&rsquo;s thank-you post</td></tr>
-                <tr><td>Superstar</td><td>$50</td><td>Thank-you post and your name on the rally thank-you board</td></tr>
-                <tr><td>Headliner</td><td>$100</td><td>Rally signage, a social media feature, and a video thank-you from Alonde</td></tr>
-                <tr><td>Presenting Sponsor</td><td>$250+</td><td>Top billing at both rallies, a featured thank-you video, and your business name on her campaign posts</td></tr>
+                <tr><td>Supporter</td><td>$25</td><td>Your name in Alonde&rsquo;s thank-you post</td></tr>
+                <tr><td>Superstar</td><td>$50</td><td>Thank-you post and your name on the feeding-day thank-you board</td></tr>
+                <tr><td>Headliner</td><td>$100</td><td>Feeding-day signage, a social media feature, and a video thank-you from Alonde</td></tr>
+                <tr><td>Presenting Sponsor</td><td>$250+</td><td>Top billing at her feeding days, a featured thank-you video, and your business name on her program posts</td></tr>
               </tbody>
             </table>
-            <p>To sponsor her campaign, contact Traniece Porter — Alonde&rsquo;s mom — at <strong>(478) 352-9749</strong> or <strong>Traneiceporter@yahoo.com</strong> and tell her how you would like to send it; she will confirm as soon as it arrives and send you a copy of the receipt as proof.</p>
-            <p class="fineprint" style="margin:0">This campaign is Alonde&rsquo;s competition run, separate from the 320 Steppers program above: campaign sponsorships and donation votes are real payments handled through the competition and Traniece directly — never program credits, and never the SoFi-to-SoFi program donations recorded on this page. No purchase or donation is necessary to vote free.</p>
+            <p>To sponsor her program, contact Traniece Porter — Alonde&rsquo;s mom — at <strong>(478) 352-9749</strong> or <strong>Traneiceporter@yahoo.com</strong> and tell her how you would like to send it; she will confirm as soon as it arrives and send you a copy of the receipt as proof.</p>
+            <p class="fineprint" style="margin:0">This program is Alonde&rsquo;s own community work through 320 Steppers: program sponsorships are real payments handled through Traniece directly — never program credits. Donations for her feeding days are recorded on the Donate page, SoFi to SoFi, like every program donation.</p>
           </div>
           <div class="panel" style="margin-top:18px">
               <div class="yr">2026</div>
-              <div><h3>Alonde — Quarter-Finalist, KIDZ BOP Next Rising Star</h3>
-              <p>Traniece&rsquo;s daughter Alonde Hylton — singing and dancing since she was two, acting and comedy too, auditioning for Disney platforms, and a devoted Hello Kitty fan — entered the very first KIDZ BOP Next Rising Star, presented by Ciara and KIDZ BOP and run by Colossal for the charity DTCare. She climbed from <strong>#54 all the way to #1</strong>: Top 5 on November 26, #2 in the Group Finals on December 3, then she <strong>won the Wildcard Round</strong> December 4–6 and took her Quarter-Finalist spot — one of only 25 children left out of about 1,000. Quarter-Finals voting runs December 7–17, the Semifinals December 18–23, the Finals December 24–30, and the winner is announced by January 29, 2027. The prize package is worth about $40,000 — and her mother cannot buy her a single donation vote under the rules, so her run belongs to her supporters. <a href="https://nextrisingstar.org/2026/alonde-8840" target="_blank" rel="noopener"><strong>Vote free for Alonde, every day →</strong></a></p></div>
+              <div><h3>Alonde — Feeding the Homeless</h3>
+              <p>Traniece&rsquo;s daughter Alonde Hylton — singing and dancing since she was two, acting and comedy too, auditioning for Disney platforms, and a devoted Hello Kitty fan — now leads a program of her own through 320 Steppers: <strong>feeding the homeless</strong>. At her feeding days she serves hamburgers and hot dogs to neighbors in need and gives out warm blankets to take along. <a href="#/donate"><strong>Donate to Alonde&rsquo;s program →</strong></a></p></div>
             </div>
         </section>
       </div>
@@ -903,14 +917,14 @@
               <p class="fineprint" style="margin-top:10px">Posting and sharing the program is an activity — it pays credits, and it is how children from everywhere find this door.</p>
             </div>
             <div class="panel">
-              <h3>★ Vote for Alonde — free, every day</h3>
-              <p>Right now the loudest way to spread the word is a vote. Alonde — Coach Shaky&rsquo;s daughter — is a Quarter-Finalist in the KIDZ BOP Next Rising Star competition, and Quarter-Finals voting runs through <strong>December 17</strong>. Copy this and send it to your people:</p>
-              <textarea id="alonde-text" readonly>Our diva did it! Alonde Hylton — Coach Shaky's daughter, right here from Georgia — WON the Wildcard Round and is a QUARTER-FINALIST in the first-ever KIDZ BOP Next Rising Star! Only 25 kids are left out of about 1,000. Vote FREE once a day for her at nextrisingstar.org/2026/alonde-8840 — Quarter-Finals end December 17. Her mama can't buy her votes under the rules, so every single vote has to come from us. Let's keep her climbing all the way! ⭐</textarea>
+              <h3>♥ Donate to Alonde — feed the homeless</h3>
+              <p>Right now the loudest way to spread the word is a donation. Alonde — Coach Shaky&rsquo;s daughter — feeds the homeless through 320 Steppers: hamburgers and hot dogs, and a warm blanket to take along. Copy this and send it to your people:</p>
+              <textarea id="alonde-text" readonly>Alonde Hylton — Coach Shaky's daughter, right here from Georgia — feeds the homeless through 320 Steppers! At her feeding days she serves hamburgers and hot dogs to neighbors in need and gives out warm blankets to take along. Donate to Alonde's program on the Donate page of the 320 Steppers app — every gift buys food and blankets for her next feeding day. Let's keep her feeding! 💜</textarea>
               <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
-                <button class="btn btn-gold" id="copy-alonde" type="button">Copy the Vote Message</button>
-                <a class="btn btn-plum" href="https://nextrisingstar.org/2026/alonde-8840" target="_blank" rel="noopener">Vote Free Now</a>
+                <button class="btn btn-gold" id="copy-alonde" type="button">Copy the Donate Message</button>
+                <a class="btn btn-plum" href="#/donate">Donate Now</a>
               </div>
-              <p class="fineprint" style="margin-top:10px">Free rallies, too: Wed Dec 9 in Warner Robins and Fri Dec 11 in Pineview — see the <a href="#/events">Events page</a>.</p>
+              <p class="fineprint" style="margin-top:10px">Her feeding days are posted on the <a href="#/events">Events page</a>.</p>
             </div>
             <div class="panel">
               <h3>Rate the app &amp; her programs</h3>
@@ -970,52 +984,28 @@
           </details>
           <div class="sec-head" style="margin-top:44px">
             <span class="tag">Coach Shaky&rsquo;s Q&amp;A Sheet</span>
-            <h2 style="font-size:1.8rem">Alonde &amp; the KIDZ BOP Next Rising Star competition</h2>
-            <p>These answers come straight from the Questions &amp; Answers sheet Coach Shaky sent for this app — everything about her daughter Alonde&rsquo;s run, in one place.</p>
+            <h2 style="font-size:1.8rem">Alonde &amp; her homeless program</h2>
+            <p>These answers come straight from the Questions &amp; Answers sheet Coach Shaky sent for this app — everything about her daughter Alonde&rsquo;s program, in one place.</p>
           </div>
           <details>
             <summary>Who is Alonde?</summary>
-            <p>Alonde Hylton is Traniece Porter&rsquo;s daughter — a little girl from Georgia who has been singing and dancing since she was 2 years old. She also acts and does comedy, is auditioning for Disney platforms, and loves Hello Kitty. She is a Quarter-Finalist in the very first KIDZ BOP Next Rising Star competition.</p>
+            <p>Alonde Hylton is Traniece Porter&rsquo;s daughter — a little girl from Georgia who has been singing and dancing since she was 2 years old, and a 320 Stepper since she was two. She also acts and does comedy, is auditioning for Disney platforms, and loves Hello Kitty. Through 320 Steppers she leads a program of her own: feeding the homeless.</p>
           </details>
           <details>
-            <summary>What is the competition — and who runs it?</summary>
-            <p>KIDZ BOP Next Rising Star is a brand-new nationwide competition for young performers ages 5 to 17. It is presented by Ciara and KIDZ BOP, run by Colossal on behalf of the charity DTCare, and every vote by donation supports Russell Wilson&rsquo;s Why Not You Foundation. Ciara is the competition&rsquo;s ambassador and presenter — she does not pick the winner: the public votes decide each round, and the Critic&rsquo;s Pick video is judged by <em>Popstar!</em> magazine&rsquo;s editors.</p>
+            <summary>What does Alonde&rsquo;s program do?</summary>
+            <p>Alonde&rsquo;s program feeds the homeless. At her feeding days, Alonde and the 320 Steppers serve hamburgers and hot dogs to neighbors in need — and give out warm blankets for them to take along. It is her own community work, run through 320 Steppers with Coach Shaky&rsquo;s team behind her.</p>
           </details>
           <details>
-            <summary>Is this the first year? Who won last year?</summary>
-            <p>Nobody — there was no competition last year. This is the very first year it has ever been held: Ciara and KIDZ BOP teamed up with Colossal to launch it on September 19, 2026, and public voting began October 26, 2026. Alonde is part of the very first class of stars it has ever had, and the first winner will be announced on or before January 29, 2027.</p>
+            <summary>How can I donate to Alonde&rsquo;s program?</summary>
+            <p>Donate on the <a href="#/donate"><strong>Donate page</strong></a> — donations are real payments sent SoFi to SoFi, recorded in the app first so they land on the program&rsquo;s record. Your gift buys the hamburgers, hot dogs, and blankets Alonde hands out. You can also sponsor her program at the levels on her page — every sponsor gets a personal thank-you from Alonde.</p>
           </details>
           <details>
-            <summary>How far has Alonde climbed?</summary>
-            <p>She started at #54 and climbed all the way to #1: #54 → #12 → #8 → #5 → #4 → #3 → #2 → #1. She made the Top 5 on November 26, finished #2 in the Group Finals on December 3, then won the Wildcard Round at #1 on December 4–6 and became a Quarter-Finalist on December 6. Only 25 contestants are left in the Quarter-Finals, out of about a thousand who started — and only the top 1 in each group moves on to the Semifinals.</p>
+            <summary>Can I give food or blankets instead of money?</summary>
+            <p>Yes — drop off unopened food or new blankets for her next feeding day. Contact Traniece Porter at (478) 352-9749 or Traneiceporter@yahoo.com first, so the team is ready for you.</p>
           </details>
           <details>
-            <summary>What is the prize?</summary>
-            <p>A package worth about $40,000: a $20,000 honorarium, the cover of <em>Popstar!</em> Magazine plus a page in <em>Rolling Stone</em>, a starring spot in a KIDZ BOP music video, and the 2027 <em>Popstar!</em> Awards in Los Angeles — red carpet, on stage, with travel included for the winner and one chaperone. As a Quarter-Finalist, Alonde can also submit a 60-second talent video for the Critic&rsquo;s Pick prize, judged by <em>Popstar!</em>&rsquo;s editors.</p>
-          </details>
-          <details>
-            <summary>What happens next — the calendar?</summary>
-            <p>Quarter-Finals voting runs December 7–17, Semifinals December 18–23, Finals December 24–30, and the winner is announced by January 29, 2027.</p>
-          </details>
-          <details>
-            <summary>How can I vote for Alonde?</summary>
-            <p>Vote free once a day at <a href="https://nextrisingstar.org/2026/alonde-8840" target="_blank" rel="noopener"><strong>nextrisingstar.org/2026/alonde-8840</strong></a>. Adults (18 and older) can also vote by donation — packages of 10, 25, 50, 100, or 250 votes — and every vote by donation is a tax-deductible gift to DTCare, a 501(c)(3) charity, granted afterward to the Why Not You Foundation. Donation votes are non-refundable, and no purchase or donation is necessary to vote free.</p>
-          </details>
-          <details>
-            <summary>Can Alonde&rsquo;s mom buy votes for her?</summary>
-            <p>No. The competition&rsquo;s rules say a parent cannot buy votes by donation for her own child. That is why Alonde&rsquo;s advance depends on supporters — every vote has to come from people like you.</p>
-          </details>
-          <details>
-            <summary>Where does the money go?</summary>
-            <p>Every vote by donation goes directly to DTCare, a 501(c)(3) charity. After the winner is announced, DTCare grants the funds to the Why Not You Foundation — the nonprofit Russell Wilson launched in 2014 (Ciara joined its board in 2017), working in education, children&rsquo;s health, and fighting poverty. Its name comes from Wilson&rsquo;s late father, Harrison B. Wilson III, who asked him &ldquo;Why not you?&rdquo; every time he doubted himself. Donations are tax-deductible for U.S. donors.</p>
-          </details>
-          <details>
-            <summary>What is KIDZ BOP?</summary>
-            <p>The #1 music brand for kids — today&rsquo;s biggest pop hits, made family-friendly and sung by kids, for kids. It was founded in 2001 by Craig Balsam and Cliff Chenfeld, through their record label Razor &amp; Tie, and this year it is celebrating its 25th birthday. It was first called &ldquo;Kids Pop&rdquo; — in a TV commercial filmed at a day camp, the words on screen read &ldquo;Kidz Bop Rocks,&rdquo; and the name stuck.</p>
-          </details>
-          <details>
-            <summary>How else can I help Alonde?</summary>
-            <p>Come celebrate at two free community rallies — free hot dogs and hamburgers for everyone, and Channel 13 WMAZ will be there: <strong>Wednesday, December 9, 6–8 PM</strong> at The Department Venues, 830 N. Houston, Warner Robins, GA 31093, and <strong>Friday, December 11, 6–8 PM</strong> at The Community Center, Pineview, GA. You can also sponsor her campaign at the levels on the <a href="#/give">Sponsor &amp; Donate page</a> — every sponsor gets a personal thank-you from Alonde. Questions? Contact Traniece Porter at (478) 352-9749 or Traneiceporter@yahoo.com.</p>
+            <summary>When is the next feeding day?</summary>
+            <p>Feeding days are posted on the <a href="#/events">Events page</a> as Coach Shaky sets them — check there for the next date, and enroll free to hold your place if you want to help serve.</p>
           </details>
         </div>
       </section>
@@ -1089,7 +1079,7 @@
               
               <ol style="margin:0 0 14px;padding-left:20px;color:var(--ink2)">
                 <li>Stuck on anything public — scholarships, joining, activities, sponsoring, donations? Tap the <strong>✦ Ask</strong> button in the corner of any page.</li>
-                <li>Type your question and tap <strong>Ask</strong> — or just tell her where you&rsquo;re headed: &ldquo;take me to the scholarships,&rdquo; &ldquo;where do I vote.&rdquo; She answers in plain words, and every answer carries a button that takes you straight to that page. The destinations at the top of her window work too — one tap and you&rsquo;re there.</li>
+                <li>Type your question and tap <strong>Ask</strong> — or just tell her where you&rsquo;re headed: &ldquo;take me to the scholarships,&rdquo; &ldquo;where do I donate.&rdquo; She answers in plain words, and every answer carries a button that takes you straight to that page. The destinations at the top of her window work too — one tap and you&rsquo;re there.</li>
                 <li>Private numbers are not hers to give — those questions go to Jay, and the money terms live in the <a href="#/agreement">sign-up agreement</a>.</li>
                 <li>And if a question is about your child or your account, your guardian or Traniece&rsquo;s team is the next stop — start from the <a href="#/faq">Questions page</a>.</li>
               </ol>
@@ -1321,7 +1311,7 @@
               <h3>Now it&rsquo;s cash — put it to work</h3>
               <ul style="margin:0 0 14px;padding-left:20px;color:var(--ink2)">
                 <li><strong>Donate:</strong> send it SoFi to SoFi toward uniforms, trips, shoes, and costumes.</li>
-                <li><strong>Get there:</strong> gas money to come to a rally or an event.</li>
+                <li><strong>Get there:</strong> gas money to come to an event.</li>
                 <li><strong>Be there:</strong> buy your event ticket with cash you already earned.</li>
               </ul>
               <a class="btn btn-plum" href="#/give">Go to Sponsor &amp; Donate</a>
@@ -1350,7 +1340,7 @@
             <p class="role">Founder &amp; CEO, 320 Steppers · Head of This App</p>
             <p>Traniece Porter built the 320 Steppers out of loss — and turned it into one of Warner Robins&rsquo; most visible mentoring programs for girls. She is the <strong>founder and head of this app</strong>: her story is its voice, her standard is its standard, and she runs its programs day to day — the team, the events, the plaques for grieving families, the prom where everybody wins.</p>
             <p>She is also a business owner — <strong>320 Steppers</strong> and <strong>F.L.B Design</strong> — and the first named adult station partner on the Dominion Network, with her own channel and radio/TV presence. The Houston Home Journal put her on its front page on December 2, 2020. In October 2022, she took her team to the main stage at Talladega Superspeedway.</p>
-            <p>And she is a mother on a mission right now: her daughter <strong>Alonde Hylton</strong> is a <strong>Quarter-Finalist in the first-ever KIDZ BOP Next Rising Star</strong> competition — one of 25 children left out of about 1,000 who started. <a href="#/home"><strong>See Alonde&rsquo;s spotlight on the front page →</strong></a></p>
+            <p>And she is a mother on a mission right now: her daughter <strong>Alonde Hylton</strong> leads a program of her own through 320 Steppers — <strong>feeding the homeless</strong>, serving hamburgers and hot dogs and giving out warm blankets to neighbors in need. <a href="#/alonde"><strong>See Alonde&rsquo;s spotlight →</strong></a></p>
             <blockquote>&ldquo;I will never change to fit in — I will be exactly who I am, and the right people will always be by my side.&rdquo;</blockquote>
           </div>
         </div>
@@ -1722,8 +1712,8 @@
               <figcaption><strong>In Her Own Words</strong>&ldquo;I will never change to fit in — I will be exactly who I am, and the right people will always be by my side.&rdquo; — Traneice</figcaption>
             </figure>
             <figure class="gcard" style="margin:0">
-              <img src="assets/alonde.jpg" alt="Coach Shaky's poster: Our Diva Did It — Alonde, Quarter-Finalist, she won the Wildcard Round, vote at nextrisingstar.org/2026/alonde-8840" />
-              <figcaption><strong>Our Diva Did It</strong>Her daughter Alonde — Quarter-Finalist in the first KIDZ BOP Next Rising Star, after winning the Wildcard Round. Vote free every day at nextrisingstar.org/2026/alonde-8840.</figcaption>
+              <img src="assets/alonde.jpg" alt="Alonde Hylton, Coach Shaky's daughter, who feeds the homeless through 320 Steppers" />
+              <figcaption><strong>Alonde Gives Back</strong>Her daughter Alonde — feeding the homeless through 320 Steppers, serving hamburgers and hot dogs and giving out warm blankets to neighbors in need.</figcaption>
             </figure>
           </div>
           <div class="sec-head" style="margin-top:44px">
@@ -1737,7 +1727,7 @@
             <div class="app-card"><h3>The front page — Houston Home Journal, December 2, 2020</h3><p>2020 — Houston County&rsquo;s newspaper put Traniece on page one: &ldquo;Using dance to turn a negative into a positive.&rdquo; The…</p><a class="btn btn-plum" href="#/story-frontpage" style="align-self:flex-start">Read This Chapter</a></div>
             <div class="app-card"><h3>A calendar that brings a community together</h3><p>The Season — The Sisterhood Christmas Ball for girls and women of all ages. The Father Daughter Dance, with best-dressed awards per age group.…</p><a class="btn btn-plum" href="#/story-calendar" style="align-self:flex-start">Read This Chapter</a></div>
             <div class="app-card"><h3>Everybody Wins — and then, Talladega</h3><p>2022 — In April 2022, her Prom for Autism Awareness Month made children with autism the honored guests — and every participant received…</p><a class="btn btn-plum" href="#/story-talladega" style="align-self:flex-start">Read This Chapter</a></div>
-            <div class="app-card"><h3>Alonde — Quarter-Finalist, KIDZ BOP Next Rising Star</h3><p>2026 — Traniece&rsquo;s daughter Alonde Hylton — singing and dancing since she was two, acting and comedy too, auditioning for Disney…</p><a class="btn btn-plum" href="#/alonde" style="align-self:flex-start">Read This Chapter</a></div>
+            <div class="app-card"><h3>Alonde — Feeding the Homeless</h3><p>2026 — Traniece&rsquo;s daughter Alonde Hylton — singing and dancing since she was two, acting and comedy too, auditioning for Disney…</p><a class="btn btn-plum" href="#/alonde" style="align-self:flex-start">Read This Chapter</a></div>
             <div class="app-card"><h3>Her own channel, her own platform — and scholarships at the door</h3><p>Now — Today Traniece heads this app and her own Dominion Network channel — TV and radio — and the door she opens is scholarships: for…</p><a class="btn btn-plum" href="#/story-channel" style="align-self:flex-start">Read This Chapter</a></div>
           </div>
 
@@ -1828,7 +1818,7 @@
           <div class="photo-grid">
             <figure><img src="assets/traniece.jpg" alt="Portrait of Traniece Porter with her own words: I will never change to fit in — I will be exactly who I am, and the right people will always be by my side" loading="lazy" /><figcaption>Portrait of Traniece Porter with her own words: I will never change to fit in — I will be exactly who I am, and the right people will always be by my side</figcaption></figure>
             <figure><img src="assets/team.jpg" alt="The 320 Steppers team in matching black uniforms with gold dollar-sign design" loading="lazy" /><figcaption>The 320 Steppers team in matching black uniforms with gold dollar-sign design</figcaption></figure>
-            <figure><img src="assets/alonde.jpg" alt="Coach Shaky's poster: Our Diva Did It — Alonde, Quarter-Finalist, she won the Wildcard Round, vote at nextrisingstar.org/2026/alonde-8840" loading="lazy" /><figcaption>Coach Shaky's poster: Our Diva Did It — Alonde, Quarter-Finalist, she won the Wildcard Round, vote at nextrisingstar.org/2026/alonde-8840</figcaption></figure>
+            <figure><img src="assets/alonde.jpg" alt="Alonde Hylton, Coach Shaky's daughter, who feeds the homeless through 320 Steppers" loading="lazy" /><figcaption>Alonde Hylton, Coach Shaky's daughter — feeding the homeless through 320 Steppers, with hamburgers, hot dogs, and warm blankets</figcaption></figure>
             <figure><img src="assets/uniform.jpg" alt="Team 320 Talladega uniform design — front and back: black racing-style suit with red sleeves, checkerboard panels, Team 320 and 320 Steppers" loading="lazy" /><figcaption>Team 320 Talladega uniform design — front and back: black racing-style suit with red sleeves, checkerboard panels, Team 320 and 320 Steppers</figcaption></figure>
             <figure><img src="assets/flb.jpg" alt="F.L.B Design fashion collage — a model in a teal fur hat, jumpsuit, and fur boots in the snow by a fire pit, three poses" loading="lazy" /><figcaption>F.L.B Design fashion collage — a model in a teal fur hat, jumpsuit, and fur boots in the snow by a fire pit, three poses</figcaption></figure>
           </div>
@@ -2242,6 +2232,18 @@
           <p>This is Traniece Porter&rsquo;s administrator door into her own app and her Dominion Network channel. It opens <strong>her things only</strong> — her own content, her TV channel, and her radio — not everything on the Dominion Network. Coming in from the Dominion side, she enters the same way: as <strong>administrator of her own channel</strong>, where she can <strong>edit her content</strong> and <strong>set the times when everything plays</strong> — the programming schedule for her TV and her radio.</p>
         </div>
         <section style="padding-top:26px">
+          <div class="panel" id="admin-locked" style="margin-bottom:18px">
+            <h3>Administrator sign-in required</h3>
+            <p>This is Traniece&rsquo;s administrator door — her content, her schedule, her back office. It stays locked until the administrator password is entered.</p>
+            <div class="field" style="margin-bottom:12px;max-width:420px">
+              <label for="admin-pass">Administrator password</label>
+              <input id="admin-pass" type="password" placeholder="Administrator password" autocomplete="off" />
+            </div>
+            <button class="btn btn-plum" id="admin-unlock" type="button">Unlock — Administrator</button>
+            <p class="fineprint" id="admin-msg" role="status" style="margin-top:10px"></p>
+            <p class="fineprint" style="margin-top:10px">Demo password for this app only — <strong>SteppersAdmin1</strong> — shown here on the gate, the same way the family apps show theirs. It is not a real account, and the door locks again when the page closes.</p>
+          </div>
+          <div id="admin-main" hidden>
           <div class="panel" style="margin-bottom:18px">
             <h3>Connected as administrator</h3>
             <p><strong>Traniece Porter</strong> — Head of 320 Steppers · Dominion Network station partner · Channel: <strong>320 Steppers (TV &amp; Radio)</strong>. Scope: this channel and this app only. Partnership terms live in the <a href="#/agreement">sign-up agreement</a> and her back office.</p>
@@ -2304,6 +2306,7 @@
               <p class="fineprint" id="schedule-empty" style="margin-top:12px">No play times set yet in this visit — set the first one from her content list.</p>
             </div>
           </div>
+          </div>
         </section>
       </div>
     </div>
@@ -2317,6 +2320,18 @@
           <p>Traniece&rsquo;s back office: who has logged in, who has donated and what they donated, who is doing the activities — her whole side of the program, monitored from one place. Her assistant below works this same office with her.</p>
         </div>
         <section style="padding-top:26px">
+          <div class="panel" id="bo-locked" style="margin-bottom:18px">
+            <h3>Back office sign-in required</h3>
+            <p>Traniece&rsquo;s dashboard — her donations, her activities, her whole side of the program. It stays locked until the administrator password is entered.</p>
+            <div class="field" style="margin-bottom:12px;max-width:420px">
+              <label for="bo-pass">Administrator password</label>
+              <input id="bo-pass" type="password" placeholder="Administrator password" autocomplete="off" />
+            </div>
+            <button class="btn btn-plum" id="bo-unlock" type="button">Unlock — Back Office</button>
+            <p class="fineprint" id="bo-msg" role="status" style="margin-top:10px"></p>
+            <p class="fineprint" style="margin-top:10px">Demo password for this app only — <strong>SteppersAdmin1</strong> — shown here on the gate, the same way the family apps show theirs. It is not a real account, and the office locks again when the page closes.</p>
+          </div>
+          <div id="bo-main" hidden>
           <div class="bo-stats">
             <div class="bo-cell"><div class="bo-num" id="bo-logins">5</div><div class="bo-lbl">People on her roster, logged in</div></div>
             <div class="bo-cell"><div class="bo-num" id="bo-donors">0</div><div class="bo-lbl">Donations recorded</div></div>
@@ -2394,7 +2409,7 @@
               <button class="amt gq" type="button" data-q="Who is doing the activities?">Who&rsquo;s doing activities?</button>
               <button class="amt gq" type="button" data-q="Draft a thank-you reply for the latest donor">Draft a thank-you</button>
               <button class="amt gq" type="button" data-q="What needs my attention?">What needs my attention?</button>
-              <button class="amt gq" type="button" data-q="How is Alonde's competition run going?">★ Alonde&rsquo;s run</button>
+              <button class="amt gq" type="button" data-q="What is Alonde's homeless program doing?">★ Alonde&rsquo;s program</button>
             </div>
             <div class="chat-row">
               <input id="goddess-input" type="text" placeholder="Ask her about your back office…" aria-label="Ask the assistant" />
@@ -2402,6 +2417,7 @@
               <button class="btn btn-plum" id="goddess-send" type="button">Ask</button>
             </div>
             <p class="fineprint" style="margin-top:10px"><label style="display:inline-flex;gap:8px;align-items:center;min-height:36px;cursor:pointer"><input type="checkbox" id="goddess-speak" style="width:20px;height:20px;accent-color:var(--plum)" /> Have her speak her answers out loud</label></p>
+          </div>
           </div>
         </section>
       </div>
@@ -2423,8 +2439,8 @@
         <section style="padding-top:26px">
           <div class="sec-head">
             <span class="tag">Coming Up</span>
-            <h2 style="font-size:1.8rem">First: Alonde&rsquo;s rallies — then her season</h2>
-            <p>Two <strong>free community rallies</strong> for Alonde&rsquo;s Quarter-Finalist run lead the board — free hot dogs and hamburgers for everyone, and Channel 13 WMAZ will be there. Enroll free to hold your place. Her five standing season events follow; tickets live on each event&rsquo;s own page.</p>
+            <h2 style="font-size:1.8rem">First: Alonde&rsquo;s feedings — then her season</h2>
+            <p>Two <strong>free community feedings</strong> with Alonde lead the board — free hamburgers and hot dogs for everyone, and warm blankets for neighbors in need. Enroll free to hold your place. Her five standing season events follow; tickets live on each event&rsquo;s own page.</p>
           </div>
           <div class="tracks" id="events-grid"></div>
           <div class="apps-grid" style="margin-top:22px">
@@ -2701,6 +2717,62 @@
         </section>
       </div>
     </div>
+    <!-- ============ PAGE: TARTARIAN WORLD MARKET TRADE SHOW ============ -->
+    <div class="view" id="view-tartarian">
+      <div class="wrap">
+        <div class="page-head">
+          <span class="tag">Tartarian World Market Trade Show</span>
+          <h1>Tartarian World Market Trade Show</h1>
+          <p><strong>September 20 – December 24, 2027</strong> · Headquartered in Fort Valley, Georgia · Airs in <strong>134 countries</strong> on Dominion Network. Payment: <strong>Bitcoin and Goldbacks only</strong> — no cash. Contact: <a href="mailto:treasurerjayel@p3smartcity.com"><strong>treasurerjayel@p3smartcity.com</strong></a> · <a href="tel:+17024175592"><strong>702-417-5592</strong></a></p>
+          <p style="margin-top:12px"><strong>320 Steppers is a Diamond sponsor of the show.</strong></p>
+        </div>
+        <section style="padding-top:26px">
+          <div class="panel" style="margin-bottom:18px">
+            <h3>Sponsorship</h3>
+            <table class="levels">
+              <thead><tr><th>Level</th><th>Amount</th></tr></thead>
+              <tbody>
+                <tr><td>Silver</td><td>$3,300</td></tr>
+                <tr><td>Gold</td><td>$33,000</td></tr>
+                <tr><td>Diamond</td><td>$330,000</td></tr>
+                <tr><td>ELITE</td><td>$3,300,000</td></tr>
+              </tbody>
+            </table>
+            <p style="margin:0">Omni-Present Solutions is the <strong>ELITE host</strong> of the show — and <strong>all partners are automatically Diamond</strong>.</p>
+          </div>
+          <div class="panel" style="margin-bottom:18px">
+            <h3>Vendors — new products only</h3>
+            <p>Vendor space is for <strong>new products only</strong>: new technology, new gaming systems, new energy. Space is <strong>$40/sq ft</strong>:</p>
+            <table class="levels">
+              <thead><tr><th>Space</th><th>Price</th></tr></thead>
+              <tbody>
+                <tr><td>10x10</td><td>$4,000</td></tr>
+                <tr><td>10x20</td><td>$8,000</td></tr>
+                <tr><td>10x30</td><td>$12,000</td></tr>
+                <tr><td>20x20 island</td><td>$18,400</td></tr>
+                <tr><td>20x30 island</td><td>$27,600</td></tr>
+                <tr><td>30x30 island</td><td>$41,400</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="panel">
+            <h3>Food vendors — sign up here</h3>
+            <p>Food vendors get <strong>free entry</strong>, a <strong>Gold-size space even at Silver</strong>, TV/radio coverage, and a listing as a <strong>Gold sponsor</strong>. Feeding is for <strong>event staff</strong> — a base of 100 people, plus 50 per tier over Gold.</p>
+            <p><strong>Approved food:</strong> healthy food, fruits and vegetables, all seafood, bison, goat, desserts, and plant-based. <strong>Not served:</strong> no chicken, no pork, no beef, no dairy.</p>
+            <p style="margin:0">Alcohol vendors need a <strong>mobile liquor license</strong>. 420-friendly <strong>licensed pop-ups only</strong>. To sign up, contact <a href="mailto:treasurerjayel@p3smartcity.com"><strong>treasurerjayel@p3smartcity.com</strong></a> or <a href="tel:+17024175592"><strong>702-417-5592</strong></a> — payment is Bitcoin and Goldbacks only, no cash.</p>
+            <p style="margin:12px 0 0">All rights reserved to Honorable Jay Ladon Dickey Senior.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="wrap" id="notfound" hidden>
+      <div class="panel" style="margin-top:26px">
+        <span class="tag">Not Found</span>
+        <h3>That page isn&rsquo;t in this app</h3>
+        <p style="margin:0">The address you followed doesn&rsquo;t match any page here. <a href="#/home"><strong>Go to the Home page</strong></a> — every page is one tap from there.</p>
+      </div>
+    </div>
     </main>
 
     <footer>
@@ -2738,7 +2810,7 @@
             <a href="#/call">Call — Dial &amp; Talk</a><br />
             <a href="#/events-season">Her Season Events</a><br />
             <a href="#/donate">Donate — SoFi to SoFi</a><br />
-            <a href="#/alonde">Alonde — Quarter-Finalist</a><br />
+            <a href="#/alonde">Alonde — Feeding the Homeless</a><br />
             <a href="#/levels">Membership Levels — The Ladder</a><br />
             <a href="#/dominion-scholarships">The Dominion Multimedia Scholarships</a><br />
             <a href="#/photos-team">Photos — The Team</a><br />
@@ -2755,7 +2827,8 @@
             <a href="#/sofi-cash">SoFi Rewards → Cash</a><br />
             <a href="#/backoffice">Back Office</a><br />
             <a href="#/android">Android</a><br />
-            <a href="#/iphone">iPhone</a>
+            <a href="#/iphone">iPhone</a><br />
+            <a href="privacy.html">Privacy Policy</a>
           </p>
         </div>
         <div>
@@ -2768,6 +2841,7 @@
       <div class="wrap" style="margin-top:22px">
         <p class="fineprint">Scholarships are earned and judged on merit; awards are services in kind unless a scholarship&rsquo;s own terms say otherwise. Credits are program credits, not cash, and carry no cash value; donations are real payments sent SoFi to SoFi, never credits. SoFi accounts and promotions are offered by SoFi on SoFi&rsquo;s own terms; the $10 joining piece is for people new to SoFi, and SoFi referral figures are SoFi&rsquo;s published promotion terms, not a guarantee from this program. Calling in this app is WebRTC voice-over-IP built on public Jitsi, the same open-source approach used by HIIYAH. Partner money terms appear only in the sign-up agreement and the partner&rsquo;s back office.</p>
         <p class="fineprint">Created by OPS' Broker</p>
+        <p class="fineprint">© 2026 Honorable Jay Ladon Dickey Senior. All Rights Reserved. No part of this app — its name, design, text, graphics, logos, or content — may be reproduced, distributed, or claimed by any other party without prior written permission. Unauthorized use may result in legal action.</p>
       </div>
     </footer>
 
@@ -2787,12 +2861,12 @@
       <div class="gp-dest" role="group" aria-label="Take me straight to a page">
         <span class="gp-dest-lbl">Where are you headed? Tap one and she takes you straight there:</span>
         <div class="gp-dest-row">
-          <button type="button" data-dest="vote">★ Vote for Alonde</button>
+          <button type="button" data-dest="donate">♥ Donate to Alonde</button>
           <button type="button" data-dest="membership">Join Free</button>
           <button type="button" data-dest="scholarships">🎓 Scholarships</button>
           <button type="button" data-dest="activities">Activities &amp; Credits</button>
           <button type="button" data-dest="give">Sponsor &amp; Donate</button>
-          <button type="button" data-dest="events">Events &amp; Rallies</button>
+          <button type="button" data-dest="events">Events</button>
           <button type="button" data-dest="watch">▶ Watch</button>
           <button type="button" data-dest="tutorial">Tutorial</button>
         </div>
@@ -2802,7 +2876,7 @@
         <input id="goddess-pub-input" type="text" placeholder="Ask — or say &lsquo;take me to…&rsquo;" aria-label="Ask about the program" />
         <button class="btn btn-plum" id="goddess-pub-send" type="button">Ask</button>
       </div>
-      <p class="fineprint" style="margin-top:8px">Tell her where you&rsquo;re going — voting, joining, scholarships, activities, sponsoring — and her answers come with a button that takes you straight to that page. Private numbers aren&rsquo;t hers to give; those go to Jay.</p>
+      <p class="fineprint" style="margin-top:8px">Tell her where you&rsquo;re going — donating, joining, scholarships, activities, sponsoring — and her answers come with a button that takes you straight to that page. Private numbers aren&rsquo;t hers to give; those go to Jay.</p>
     </div>
 
     <button id="to-top" type="button" aria-label="Back to top">↑ Top</button>
@@ -2997,19 +3071,22 @@
         }
 
         /* ---------- Router: every link opens its own page ---------- */
-        var VIEWS = ["home","programs","program-stop","program-wins","program-dominion","photos","photos-team","photos-events","photos-record","how","activities","activity","give","donate","alonde","promote","faq","tutorial","tut-1","tut-2","tut-3","tut-4","tut-5","tut-6","tut-7","tut-8","tut-9","tut-10","sofi-cash","story","story-march20","story-mentoring","story-frontpage","story-calendar","story-talladega","story-channel","story-record","scholarships","dominion-scholarships","membership","levels","events","events-season","ticket","enroll","vendor","watch","community","connect","call","apply","agreement","connections","admin","backoffice","download","android","iphone"];
+        var VIEWS = ["home","programs","program-stop","program-wins","program-dominion","photos","photos-team","photos-events","photos-record","how","activities","activity","give","donate","alonde","promote","faq","tutorial","tut-1","tut-2","tut-3","tut-4","tut-5","tut-6","tut-7","tut-8","tut-9","tut-10","sofi-cash","story","story-march20","story-mentoring","story-frontpage","story-calendar","story-talladega","story-channel","story-record","scholarships","dominion-scholarships","membership","levels","events","events-season","tartarian","ticket","enroll","vendor","watch","community","connect","call","apply","agreement","connections","admin","backoffice","download","android","iphone"];
         function parseHash(){
           var h = window.location.hash.replace(/^#\/?/, "");
           var parts = h.split("/");
           var view = parts[0] || "home";
-          if (VIEWS.indexOf(view) === -1) view = "home";
-          return { view: view, section: parts[1] || null };
+          var notFound = VIEWS.indexOf(view) === -1;
+          if (notFound) view = "home";
+          return { view: view, section: parts[1] || null, notFound: notFound };
         }
         function showView(){
           var r = parseHash();
+          var nf = $("notfound");
+          if (nf) nf.hidden = !r.notFound;
           for (var i = 0; i < VIEWS.length; i++){
             var el = $("view-" + VIEWS[i]);
-            if (el) el.className = "view" + (VIEWS[i] === r.view ? " active" : "");
+            if (el) el.className = "view" + (!r.notFound && VIEWS[i] === r.view ? " active" : "");
           }
           var navs = document.querySelectorAll("[data-nav]");
           var navKey = r.view;
@@ -3031,6 +3108,7 @@
           if (r.view === "enroll" && typeof renderEnrollPage === "function") renderEnrollPage(r.section);
           if (r.view === "vendor" && typeof renderVendorPage === "function") renderVendorPage(r.section);
           if (r.view === "watch" && typeof renderWatchGate === "function") renderWatchGate();
+          if (typeof renderAdminGate === "function") renderAdminGate();
           if (r.view === "activity" && typeof renderActivityPage === "function") renderActivityPage(r.section);
           if (r.view === "activities" && typeof renderActHub === "function") renderActHub();
           if (r.view !== "watch" && typeof pauseFeed === "function") pauseFeed();
@@ -3042,11 +3120,40 @@
         }
         document.body.className += (document.body.className ? " " : "") + "routed";
         window.addEventListener("hashchange", showView);
-        setTimeout(showView, 0);
+        showView();
         function go(view, section){
           var h = "#/" + view + (section ? "/" + section : "");
           if (window.location.hash === h) showView(); else window.location.hash = h;
         }
+
+        /* ---------- Administrator gate: admin + back office stay locked until sign-in ---------- */
+        var adminUnlocked = false;
+        var ADMIN_PASS = "SteppersAdmin1";
+        function renderAdminGate(){
+          var al = $("admin-locked"), am = $("admin-main"), bl = $("bo-locked"), bm = $("bo-main");
+          if (al) al.hidden = adminUnlocked;
+          if (am) am.hidden = !adminUnlocked;
+          if (bl) bl.hidden = adminUnlocked;
+          if (bm) bm.hidden = !adminUnlocked;
+        }
+        function wireGate(btnId, passId, msgId){
+          var btn = $(btnId), inp = $(passId), msg = $(msgId);
+          function attempt(){
+            if (inp && inp.value === ADMIN_PASS){
+              adminUnlocked = true;
+              inp.value = "";
+              if (msg) msg.textContent = "";
+              renderAdminGate();
+            } else if (msg){
+              msg.textContent = "That password doesn't open this door — use the administrator password shown on this gate.";
+            }
+          }
+          if (btn) btn.addEventListener("click", attempt);
+          if (inp) inp.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.keyCode === 13){ e.preventDefault(); attempt(); } });
+        }
+        wireGate("admin-unlock", "admin-pass", "admin-msg");
+        wireGate("bo-unlock", "bo-pass", "bo-msg");
+        renderAdminGate();
 
         /* ---------- Sidebar + Pages dropdown ---------- */
         var sidebarEl = $("sidebar"), sideOverlayEl = $("side-overlay"), pagesPanelEl = $("pages-panel");
@@ -4002,8 +4109,8 @@
           if (/schedule|play time|tv|radio|channel|content|edit/.test(q)){
             return "Your channel lives in your Administrator — the gold door at the top of this office. There you edit your own content and set play times for your TV channel and your radio. So far " + schedule.length + " play time(s) are set. It opens your channel only — not the whole Dominion Network.";
           }
-          if (/alonde|rising star|kidz bop|vote|rally|rallies|wildcard|quarter/.test(q)){
-            return "Alonde's run, Traniece: your daughter is a Quarter-Finalist in the first KIDZ BOP Next Rising Star — climbed #54 to #1, Top 5 on Nov 26, #2 in the Group Finals Dec 3, won the Wildcard Round Dec 4–6, one of 25 left from about 1,000. Her spotlight is live on the app's Home page with her poster, the calendar (Quarter-Finals Dec 7–17, Semifinals Dec 18–23, Finals Dec 24–30, winner by Jan 29, 2027), and the free daily vote link — nextrisingstar.org/2026/alonde-8840. Her full Q&A sheet is on the Questions page, her campaign sponsor levels ($25 / $50 / $100 / $250+) are on the Sponsor & Donate page, a copy-ready vote message is on the Promote page, and both free rallies — Wed Dec 9, 6–8 PM at The Department Venues in Warner Robins, and Fri Dec 11, 6–8 PM at The Community Center in Pineview — lead the Events board with free enrollment. Remember the rule: you can't buy donation votes for your own child, so this one runs on supporters.";
+          if (/alonde|homeless|blanket|feeding/.test(q)){
+            return "Alonde's program, Traniece: your daughter feeds the homeless through 320 Steppers — hamburgers and hot dogs served fresh at her feeding days, and warm blankets for neighbors to take along. Her spotlight is live on her own page in the app, her full Q&A sheet is on the Questions page, her program sponsor levels ($25 / $50 / $100 / $250+) are on her page, a copy-ready donate message is on the Promote page, and her two free community feedings — Wed Dec 9, 6–8 PM at The Department Venues in Warner Robins, and Fri Dec 11, 6–8 PM at The Community Center in Pineview — lead the Events board with free enrollment. Donations for her program are recorded on the Donate page, SoFi to SoFi.";
           }
           if (/sponsor|certificate/.test(q)){
             return "Sponsorship runs on activities, never cash and never votes: " + state.sponsored + " child(ren) sponsored so far by activities, at 300 credits each — and credits do nothing else. Every sponsorship issues a certificate of appreciation naming the child: " + state.certificates.length + " certificate(s) issued so far, each listed in the sponsor's member account and counted right here in your back office. Uniforms, trips, and every other cause are donations: real payments sent SoFi to SoFi. Every activity a guardian finishes is in your back office by name.";
@@ -4019,7 +4126,7 @@
         function gLinksFor(qRaw){
           var q = qRaw.toLowerCase();
           if (/schedule|play time|tv|radio|channel|content|edit/.test(q)) return [navTo("Open Your Administrator", "admin", null, true)];
-          if (/alonde|rising star|kidz bop|vote|rally|rallies|wildcard|quarter/.test(q)) return [navOut("★ Alonde's Vote Page", "https://nextrisingstar.org/2026/alonde-8840", true), navTo("Her Spotlight on Home", "home", "alonde"), navTo("Rallies on the Events Board", "events"), navTo("Campaign Sponsors", "give")];
+          if (/alonde|homeless|blanket|feeding/.test(q)) return [navTo("Alonde's Spotlight", "alonde", null, true), navTo("Donate to Her Program", "donate"), navTo("Feedings on the Events Board", "events"), navTo("Sponsor & Donate", "give")];
           if (/donat|donor|gave|gift|sponsor|certificate/.test(q)) return [navTo("Open Sponsor & Donate", "give", null, true)];
           if (/ticket|event/.test(q)) return [navTo("Open Events & Tickets", "events", null, true)];
           if (/activit|doing|participat/.test(q)) return [navTo("Open the Activity Board", "activities", null, true)];
@@ -4058,10 +4165,10 @@
 
         /* ---------- Discreet Goddess presence: public side — she navigates, not just answers ---------- */
         var pubLog = $("goddess-pub-log");
-        var VOTE_URL = "https://nextrisingstar.org/2026/alonde-8840";
+        var DONATE_LINK = null;
         function navTo(label, view, section, gold){ return { label: label, view: view, section: section || null, gold: !!gold }; }
         function navOut(label, url, gold){ return { label: label, url: url, gold: !!gold }; }
-        var VOTE_LINK = navOut("★ Vote Free for Alonde", VOTE_URL, true);
+        DONATE_LINK = navTo("♥ Donate to Alonde — Feed the Homeless", "donate", null, true);
         function closePop(){ $("goddess-pop").className = ""; }
         function pubSay(who, text, links){
           var d = document.createElement("div");
@@ -4093,27 +4200,27 @@
         }
         /* destination matcher: turns "take me to…" / "where is…" into a page */
         function destFor(q){
-          if (/vote|voting page/.test(q)) return { say: "Taking you straight to Alonde's voting page — it opens in a new tab, and voting free once a day is what keeps her climbing.", links: [VOTE_LINK, navTo("See Her Spotlight on Home", "home", "alonde")] };
-          if (/rall(y|ies)/.test(q)) return { say: "The rallies lead the Events & Tickets board — tap below and I'll take you right to them. Enroll free on either one to save your place.", links: [navTo("Take Me to the Rallies", "events", null, true)] };
+          if (/homeless|feed(ing)? the|blanket/.test(q)) return { say: "Alonde's program feeds the homeless — hamburgers, hot dogs, and warm blankets, through 320 Steppers. Donations are recorded on the Donate page. Tap below and I'll take you there.", links: [DONATE_LINK, navTo("See Her Spotlight", "alonde")] };
+          if (/rall(y|ies)|feeding|community meal/.test(q)) return { say: "Alonde's free community feedings lead the Events & Tickets board — tap below and I'll take you right to them. Enroll free on either one to save your place.", links: [navTo("Take Me to the Feedings", "events", null, true)] };
           if (/scholarship/.test(q)) return { say: "The Dominion TV and radio scholarships live on one board here — with Traniece's three tracks. Tap below and I'll take you straight there.", links: [navTo("Take Me to Scholarships", "scholarships", null, true), navTo("Start the Free Application", "apply")] };
           if (/apply|application|enroll in/.test(q)) return { say: "One free application starts any scholarship or track — for a child, the guardian fills it in and signs off. Tap below and I'll take you to it.", links: [navTo("Take Me to the Application", "apply", null, true)] };
           if (/join|sign up|sign-up|member|membership/.test(q)) return { say: "Joining is free and it's step one for everything — you start as a Silver member. Tap below and I'll take you to the sign-up.", links: [navTo("Take Me to Membership — Free", "membership", null, true)] };
           if (/activit|credit|purse|earn/.test(q)) return { say: "The activity board is where every activity pays — credits, SoFi cash, or both — and your purse lives there too. Tap below and I'll take you to it.", links: [navTo("Take Me to Activities & Credits", "activities", null, true)] };
           if (/sponsor|donat|give|donate/.test(q)) return { say: "Sponsoring a child with 300 credits and donating SoFi-to-SoFi both live on the Sponsor & Donate page. Tap below and I'll take you there.", links: [navTo("Take Me to Sponsor & Donate", "give", null, true)] };
-          if (/event|ticket|christmas ball|father daughter|car show|\bprom\b|workshop/.test(q)) return { say: "Everything coming up is on the Events & Tickets board — rallies first right now. Tap below and I'll take you there.", links: [navTo("Take Me to Events & Tickets", "events", null, true)] };
+          if (/event|ticket|christmas ball|father daughter|car show|\bprom\b|workshop/.test(q)) return { say: "Everything coming up is on the Events & Tickets board. Tap below and I'll take you there.", links: [navTo("Take Me to Events & Tickets", "events", null, true)] };
           if (/watch|video|photo|feed/.test(q)) return { say: "Watch is the members' video and photo room — swipe up and the next one plays. It's members-only, so it opens once you're signed up. Tap below and I'll take you.", links: [navTo("Take Me to Watch", "watch", null, true)] };
           if (/tutorial|guide|how (do|to) use|show me around|tour/.test(q)) return { say: "The Tutorial walks the whole app step by step, and every topic ends with the button to that page. Tap below and I'll take you.", links: [navTo("Take Me to the Tutorial", "tutorial", null, true)] };
           if (/story|traniece|bron|who is she/.test(q)) return { say: "Her Story is Traniece's page — Bron, March 20, and how a mentoring dance team became a movement. Tap below and I'll take you.", links: [navTo("Take Me to Her Story", "story", null, true)] };
-          if (/faq|question|answers/.test(q)) return { say: "The Questions page has the straight answers families ask — costs, credits vs. money, sponsorship, donations, and Alonde's whole competition Q&A. Tap below and I'll take you.", links: [navTo("Take Me to Questions", "faq", null, true)] };
+          if (/faq|question|answers/.test(q)) return { say: "The Questions page has the straight answers families ask — costs, credits vs. money, sponsorship, donations, and Alonde's whole program Q&A. Tap below and I'll take you.", links: [navTo("Take Me to Questions", "faq", null, true)] };
           if (/download|install|home screen|get the app/.test(q)) return { say: "Get the App has the Android and iPhone steps for putting 320 Steppers on your home screen. Tap below and I'll take you.", links: [navTo("Take Me to Get the App", "download", null, true)] };
           if (/connect|call|text|message|live/.test(q)) return { say: "Connect is where members text and open voice, video, and live rooms. Tap below and I'll take you.", links: [navTo("Take Me to Connect", "connect", null, true)] };
           if (/community|studio|podcast|launch|dominion/.test(q)) return { say: "Community & Studio is where members post, cut podcasts, and launch content to Traniece's Dominion channel. Tap below and I'll take you.", links: [navTo("Take Me to Community & Studio", "community", null, true)] };
           if (/agreement|terms/.test(q)) return { say: "The sign-up agreement holds every term in one place — levels, perks, and all the money terms. Tap below and I'll take you.", links: [navTo("Take Me to the Agreement", "agreement", null, true)] };
-          if (/promote|share|invite|qr|spread/.test(q)) return { say: "Spread the Word has your ready-to-send invitation, the family QR code, and Alonde's copy-ready vote message. Tap below and I'll take you.", links: [navTo("Take Me to Spread the Word", "promote", null, true)] };
+          if (/promote|share|invite|qr|spread/.test(q)) return { say: "Spread the Word has your ready-to-send invitation, the family QR code, and Alonde's copy-ready donate message. Tap below and I'll take you.", links: [navTo("Take Me to Spread the Word", "promote", null, true)] };
           if (/vendor/.test(q)) return { say: "Vendor sign-up puts you on the list for her events — food tables, goods, cars, services. Tap below and I'll take you.", links: [navTo("Take Me to Vendor Sign-Up", "vendor", null, true)] };
           if (/family|connections|other apps/.test(q)) return { say: "Family Connections shows the whole Omni-Present Solutions family and how this app ties to each one. Tap below and I'll take you.", links: [navTo("Take Me to Family Connections", "connections", null, true)] };
           if (/how it works|how does (this|it) work/.test(q)) return { say: "How It Works lays out the free path step by step — sign up, SoFi, activities, credits, scholarship. Tap below and I'll take you.", links: [navTo("Take Me to How It Works", "how", null, true)] };
-          if (/alonde|spotlight/.test(q)) return { say: "Alonde's spotlight — poster, her whole climb, the calendar, and the vote button — is right on the Home page. Tap below and I'll take you straight to it.", links: [navTo("Take Me to Alonde's Spotlight", "home", "alonde", true), VOTE_LINK] };
+          if (/alonde|spotlight/.test(q)) return { say: "Alonde's spotlight — her feeding-the-homeless and blanket program — is on her own page. Tap below and I'll take you straight to it.", links: [navTo("Take Me to Alonde's Spotlight", "alonde", null, true), DONATE_LINK] };
           if (/home|front page|start|beginning|main/.test(q)) return { say: "Taking you to the front page — every door in the app starts there.", links: [navTo("Take Me Home", "home", null, true)] };
           return null;
         }
@@ -4125,19 +4232,16 @@
           if (/take me|bring me|carry me|go to|get me to|show me|open the|i want to go|i need to go|where is|where'?s the|where do i find|how do i get|i'?m lost|im lost|lost|navigate|directions|menu|headed|heading/.test(q)){
             var dest = destFor(q);
             if (dest) return { t: dest.say, links: dest.links };
-            return { t: "Tell me where you're headed and I'll take you straight there — or tap any of these:", links: [VOTE_LINK, navTo("Join Free", "membership"), navTo("🎓 Scholarships", "scholarships"), navTo("Activities & Credits", "activities"), navTo("Sponsor & Donate", "give"), navTo("Events & Tickets", "events"), navTo("Tutorial — Find Everything", "tutorial")] };
+            return { t: "Tell me where you're headed and I'll take you straight there — or tap any of these:", links: [DONATE_LINK, navTo("Join Free", "membership"), navTo("🎓 Scholarships", "scholarships"), navTo("Activities & Credits", "activities"), navTo("Sponsor & Donate", "give"), navTo("Events & Tickets", "events"), navTo("Tutorial — Find Everything", "tutorial")] };
           }
-          if (/alonde|rising star|kidz bop|wildcard|quarter/.test(q)){
-            return { t: "Alonde Hylton is Coach Shaky's daughter — and she's a Quarter-Finalist in the very first KIDZ BOP Next Rising Star competition, presented by Ciara and KIDZ BOP and run by Colossal for the charity DTCare. She climbed from #54 all the way to #1, won the Wildcard Round December 4–6, and is one of only 25 kids left out of about 1,000. Voting is free once every day, and Quarter-Finals voting runs through December 17 (Semifinals December 18–23, Finals December 24–30, winner announced by January 29, 2027). The prize package is worth about $40,000. Tap a button below and I'll take you straight to her spotlight, her vote page, the rallies, or her campaign sponsorship.", links: [VOTE_LINK, navTo("Her Spotlight on Home", "home", "alonde"), navTo("The Two Free Rallies", "events"), navTo("Sponsor Her Campaign", "give")] };
+          if (/alonde|homeless|blanket/.test(q)){
+            return { t: "Alonde Hylton is Coach Shaky's daughter — and she leads a program of her own through 320 Steppers: feeding the homeless. At her feeding days she serves hamburgers and hot dogs to neighbors in need and gives out warm blankets to take along. The program runs on donations, recorded on the Donate page. Tap a button below and I'll take you straight to her spotlight, the Donate page, her feedings, or Sponsor & Donate.", links: [DONATE_LINK, navTo("Her Spotlight", "alonde"), navTo("Her Free Feedings", "events"), navTo("Sponsor & Donate", "give")] };
           }
-          if (/vote|voting/.test(q)){
-            return { t: "Voting for Alonde is free once every day on her competition page — tap the gold button below and it opens for you. Quarter-Finals voting runs through December 17. Adults 18 and older can also vote by donation on her page (10, 25, 50, 100, or 250 votes); every donation vote is a tax-deductible gift to DTCare, the competition's charity, supporting the Why Not You Foundation. One rule that matters: her own mother cannot buy donation votes for her — the competition forbids it — so her advance depends on supporters.", links: [VOTE_LINK, navTo("Her Spotlight on Home", "home", "alonde"), navTo("Competition Q&A", "faq")] };
+          if (/rally|rallies|hot dog|hamburger|wamaz|pineview|department venues|feeding/.test(q)){
+            return { t: "Alonde's free community feedings serve hamburgers and hot dogs to neighbors in need, with warm blankets to take along. Wednesday, December 9, 6–8 PM at The Department Venues, 830 N. Houston, Warner Robins, GA 31093. And Friday, December 11, 6–8 PM at The Community Center, Pineview, GA. Both feedings lead the Events & Tickets board — tap below, I'll take you there, and tap Enroll Free on either one to save your place.", links: [navTo("Take Me to the Feedings", "events", null, true)] };
           }
-          if (/rally|rallies|hot dog|wamaz|pineview|department venues/.test(q)){
-            return { t: "There are two free community rallies for Alonde's Quarter-Finalist run — free hot dogs and hamburgers for everyone, and Channel 13 WMAZ will be there. Wednesday, December 9, 6–8 PM at The Department Venues, 830 N. Houston, Warner Robins, GA 31093. And Friday, December 11, 6–8 PM at The Community Center, Pineview, GA. Both rallies lead the Events & Tickets board — tap below, I'll take you there, and tap Enroll Free on either one to save your place.", links: [navTo("Take Me to the Rallies", "events", null, true)] };
-          }
-          if (/sponsor her|her campaign|campaign sponsor/.test(q)){
-            return { t: "Sponsoring Alonde's campaign lives on the Sponsor & Donate page, in the panel called 'Sponsor Alonde Hylton' — tap below and I'll take you straight to it. The levels from Coach Shaky's flyer: Rising Star Supporter $25 (your name in her thank-you post), Superstar $50 (thank-you post plus your name on the rally thank-you board), Headliner $100 (rally signage, a social media feature, and a video thank-you from Alonde), and Presenting Sponsor $250+ (top billing at both rallies, a featured thank-you video, and your business name on her campaign posts). To sponsor, contact Traniece Porter at (478) 352-9749 or Traneiceporter@yahoo.com. That's separate from sponsoring a child into a scholarship with 300 credits — that one is activities, never cash.", links: [navTo("Take Me to Sponsor Her Campaign", "give", null, true)] };
+          if (/sponsor her|her program|program sponsor/.test(q)){
+            return { t: "Sponsoring Alonde's program lives on her page, in the panel called 'Donate to Alonde's Program' — tap below and I'll take you straight to it. The levels from Coach Shaky's flyer: Supporter $25 (your name in her thank-you post), Superstar $50 (thank-you post plus your name on the feeding-day thank-you board), Headliner $100 (feeding-day signage, a social media feature, and a video thank-you from Alonde), and Presenting Sponsor $250+ (top billing at her feeding days, a featured thank-you video, and your business name on her program posts). To sponsor, contact Traniece Porter at (478) 352-9749 or Traneiceporter@yahoo.com. That's separate from sponsoring a child into a scholarship with 300 credits — that one is activities, never cash.", links: [navTo("Take Me to Alonde's Page", "alonde", null, true)] };
           }
           if (/scholarship|apply|application/.test(q)){
             return { t: "The scholarships on this app's board are the Dominion TV and radio scholarships and Traniece's three tracks. Pick one and tap Start Application; the application is free, and for a child the guardian signs off. Tap below and I'll take you straight there.", links: [navTo("Take Me to Scholarships", "scholarships", null, true), navTo("Start the Free Application", "apply")] };
@@ -4164,7 +4268,7 @@
             return { t: "320 Steppers is Traniece Porter's mentoring dance team in Warner Robins, Georgia — mentoring first, dance second. She founded it for her brother Bron: 320 is his date, March 20. Her motto for the girls: prepare for the unexpected. Her full story is on its own page — tap below and I'll take you.", links: [navTo("Take Me to Her Story", "story", null, true)] };
           }
           if (/ticket|christmas ball|father daughter|car show|workshop|\bprom\b|event/.test(q)){
-            return { t: "Events live on the Events & Tickets board — and right now two free community rallies for Alonde's Quarter-Finalist run lead it: Wednesday, December 9 in Warner Robins and Friday, December 11 in Pineview, both 6–8 PM, free for everyone. Traniece's season events — the Sisterhood Christmas Ball, the Father Daughter Dance, the Everybody Wins autism-awareness prom, the car show, and the dance workshops — each have their own ticket page. Tickets are real-money purchases, never credits: record yours in the app, it is written to her back office, and you send the payment from your SoFi to the program's SoFi — the sending itself is handled offline, outside the app. Tap below and I'll take you to the board.", links: [navTo("Take Me to Events & Tickets", "events", null, true)] };
+            return { t: "Events live on the Events & Tickets board — and right now two free community feedings with Alonde lead it: Wednesday, December 9 in Warner Robins and Friday, December 11 in Pineview, both 6–8 PM, free for everyone. Traniece's season events — the Sisterhood Christmas Ball, the Father Daughter Dance, the Everybody Wins autism-awareness prom, the car show, and the dance workshops — each have their own ticket page. Tickets are real-money purchases, never credits: record yours in the app, it is written to her back office, and you send the payment from your SoFi to the program's SoFi — the sending itself is handled offline, outside the app. Tap below and I'll take you to the board.", links: [navTo("Take Me to Events & Tickets", "events", null, true)] };
           }
           if (/app|download|install|phone/.test(q)){
             return { t: "You can install this app right from the Get the App page — Android and iPhone steps are there, and it works on any device, Galaxy S9 to laptop. If a device can't install, the whole program still runs here in the browser. Tap below and I'll take you to the steps.", links: [navTo("Take Me to Get the App", "download", null, true)] };
@@ -4172,9 +4276,9 @@
           if (/live|call|voice|text|message|podcast|radio|tv|dominion|launch/.test(q)){
             return { t: "Members text, call, and go live from the Connect page — voice and video run on WebRTC through public Jitsi, the same approach as HIIYAH. Content is made in the Community studio — visuals for TV, podcasts for radio — and launched to Traniece's channel on the Dominion Network. Tap below and I'll take you to either one.", links: [navTo("Take Me to Connect", "connect", null, true), navTo("Community & Studio", "community")] };
           }
-          return { t: "I can take you anywhere in the public program: scholarships, joining free, activities and credits, sponsoring a child, donations, getting the app — and Alonde's Quarter-Finalist run: her vote page, her two free rallies, and how to sponsor her campaign. Just tell me where you're headed, or tap one of these:", links: [VOTE_LINK, navTo("🎓 Scholarships", "scholarships"), navTo("Join Free", "membership"), navTo("Activities & Credits", "activities"), navTo("Tutorial — Find Everything", "tutorial")] };
+          return { t: "I can take you anywhere in the public program: scholarships, joining free, activities and credits, sponsoring a child, donations, getting the app — and Alonde's homeless program: her spotlight, her two free feedings, and how to donate to it. Just tell me where you're headed, or tap one of these:", links: [DONATE_LINK, navTo("🎓 Scholarships", "scholarships"), navTo("Join Free", "membership"), navTo("Activities & Credits", "activities"), navTo("Tutorial — Find Everything", "tutorial")] };
         }
-        pubSay("her", "Welcome to 320 Steppers — I'm the Goddess, and my job here is getting you where you're going. Tell me what you came for — voting for Alonde, joining free, scholarships, activities, sponsoring a child — and I'll answer with a button that takes you straight there. Or tap a destination up top and skip the typing.", [VOTE_LINK, navTo("Join Free", "membership"), navTo("🎓 Scholarships", "scholarships"), navTo("Activities & Credits", "activities")]);
+        pubSay("her", "Welcome to 320 Steppers — I'm the Goddess, and my job here is getting you where you're going. Tell me what you came for — donating to Alonde's homeless program, joining free, scholarships, activities, sponsoring a child — and I'll answer with a button that takes you straight there. Or tap a destination up top and skip the typing.", [DONATE_LINK, navTo("Join Free", "membership"), navTo("🎓 Scholarships", "scholarships"), navTo("Activities & Credits", "activities")]);
         $("goddess-fab").addEventListener("click", function(){
           var pop = $("goddess-pop");
           pop.className = pop.className.indexOf("show") > -1 ? "" : "show";
@@ -4190,7 +4294,6 @@
         for (var di = 0; di < destBtns.length; di++){
           destBtns[di].addEventListener("click", function(){
             var key = this.getAttribute("data-dest");
-            if (key === "vote"){ window.open(VOTE_URL, "_blank", "noopener"); return; }
             closePop(); go(key);
           });
         }
@@ -4204,14 +4307,14 @@
           ta.focus(); ta.select();
           if (navigator.clipboard && navigator.clipboard.writeText){
             navigator.clipboard.writeText(ta.value).then(function(){
-              toast("Vote message copied — send it everywhere Alonde's people are.");
+              toast("Donate message copied — send it everywhere Alonde's people are.");
             }, function(){
-              toast("The vote message is selected — copy it and send it on.");
+              toast("The donate message is selected — copy it and send it on.");
             });
           } else {
             var ok = false;
             try { ok = document.execCommand("copy"); } catch(e){}
-            toast(ok ? "Vote message copied — send it everywhere Alonde's people are." : "The vote message is selected — copy it and send it on.");
+            toast(ok ? "Donate message copied — send it everywhere Alonde's people are." : "The donate message is selected — copy it and send it on.");
           }
         });
         $("copy-invite").addEventListener("click", function(){
@@ -4259,16 +4362,16 @@
 
         /* ---------- Events & tickets ---------- */
         var ticketEvents = [
-          { slug:"rally-war", name:"Alonde Quarter-Finalist Rally — Warner Robins", img:"assets/alonde.jpg",
-            alt:"Alonde Quarter-Finalist poster — Our Diva Did It, she won the Wildcard Round, vote at nextrisingstar.org/2026/alonde-8840",
-            blurb:"A free community rally celebrating Alonde Hylton's Quarter-Finalist run in the KIDZ BOP Next Rising Star competition — free hot dogs and hamburgers for everyone, and Channel 13 WMAZ will be there. Come cheer her on and cast your free daily vote together.",
+          { slug:"rally-war", name:"Alonde's Community Feeding — Warner Robins", img:"assets/alonde.jpg",
+            alt:"Alonde Hylton feeding the community — free hamburgers and hot dogs, and warm blankets for neighbors in need",
+            blurb:"A free community feeding with Alonde Hylton and the 320 Steppers — free hamburgers and hot dogs for everyone, and warm blankets for neighbors in need. Come eat, come serve, come be part of her program.",
             detail:"Wednesday, December 9, 2026 · 6–8 PM · The Department Venues, 830 N. Houston, Warner Robins, GA 31093 · Free for everyone",
-            types:[{ label:"Free Community Rally — Save My Place", price:0 }] },
-          { slug:"rally-pineview", name:"Alonde Quarter-Finalist Rally — Pineview", img:"assets/alonde.jpg",
-            alt:"Alonde Quarter-Finalist poster — Our Diva Did It, she won the Wildcard Round, vote at nextrisingstar.org/2026/alonde-8840",
-            blurb:"The second free community rally for Alonde's Quarter-Finalist run — free hot dogs and hamburgers for everyone, and Channel 13 WMAZ will be there. Quarter-Finals voting runs through December 17, so every day and every vote counts.",
+            types:[{ label:"Free Community Feeding — Save My Place", price:0 }] },
+          { slug:"rally-pineview", name:"Alonde's Community Feeding — Pineview", img:"assets/alonde.jpg",
+            alt:"Alonde Hylton feeding the community — free hamburgers and hot dogs, and warm blankets for neighbors in need",
+            blurb:"The second free community feeding in Alonde's program — free hamburgers and hot dogs for everyone, and warm blankets for neighbors in need, served by Alonde and the 320 Steppers.",
             detail:"Friday, December 11, 2026 · 6–8 PM · The Community Center, Pineview, GA · Free for everyone",
-            types:[{ label:"Free Community Rally — Save My Place", price:0 }] },
+            types:[{ label:"Free Community Feeding — Save My Place", price:0 }] },
           { slug:"ball", name:"Sisterhood Christmas Ball", img:"assets/ball.jpg",
             alt:"Sisterhood Christmas Ball flyer — December 19th, CEO Traneice Porter, hosted by Klassy Ladez",
             blurb:"Her December celebration for girls and women of all ages — sisters, mothers, aunts, and grandmothers from all the surrounding counties, dressed their best and honored together. Hosted by Klassy Ladez.",
@@ -4558,7 +4661,7 @@
         var FEED = [
           { type:"video", src:"assets/intro.mp4", poster:"assets/team.jpg", fit:"contain", kind:"Video · The Intro", cap:"The 320 Steppers intro — who we are, what we stand for, and the door we open: scholarships. Welcome to 320. 💜", link:"#/membership", linkText:"Join Free — Become a Member" },
           { type:"video", src:"assets/clip-team.mp4", poster:"assets/team.jpg", kind:"Moment · The Team", cap:"The team in black and gold. Mentoring first, dance second — in every room we walk into.", link:"#/story", linkText:"Read Her Story" },
-          { type:"photo", src:"assets/alonde.jpg", kind:"★ Quarter-Finalist · Alonde", cap:"Our diva did it! Alonde — Coach Shaky's daughter — won the Wildcard Round and is a Quarter-Finalist in the first KIDZ BOP Next Rising Star. Only 25 kids left. Quarter-Finals voting runs through December 17 — vote free once a day!", link:"https://nextrisingstar.org/2026/alonde-8840", linkText:"★ Vote Free for Alonde" },
+          { type:"photo", src:"assets/alonde.jpg", kind:"★ Alonde · Feeding the Homeless", cap:"Alonde — Coach Shaky's daughter — feeds the homeless through 320 Steppers: hamburgers and hot dogs served with love, and a warm blanket to take along. This is her program, and it runs on donations.", link:"#/donate", linkText:"♥ Donate to Alonde" },
           { type:"photo", src:"assets/traniece.jpg", kind:"Photo · Coach Shaky", cap:"“I will never change to fit in — I will be exactly who I am, and the right people will always be by my side.” — Traniece Porter, founder.", link:"#/story", linkText:"Her Story" },
           { type:"video", src:"assets/clip-talladega.mp4", poster:"assets/talladega.jpg", kind:"Moment · Talladega", cap:"October 2, 2022 — a mentoring team from Warner Robins on the main stage at Talladega Superspeedway, ahead of the YellaWood 500.", link:"#/events", linkText:"See Her Events" },
           { type:"photo", src:"assets/prom.jpg", kind:"Photo · Everybody Wins", cap:"Prom 2022, Autism Awareness Month: the honored guests, and every single participant received an award. Nobody goes home a loser.", link:"#/enroll/prom", linkText:"Enroll Free — Everybody Wins Prom" },

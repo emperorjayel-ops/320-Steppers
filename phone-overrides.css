@@ -1,0 +1,18 @@
+/* =====================================================================
+   320 Steppers — phone sizing fixes (audit Dec 22, 2026)
+   HOW TO APPLY: add this whole block as a NEW <style> element at the very
+   end of <head> in index.html, AFTER all existing <style> blocks.
+   Sizing/spacing only.
+   NOTE: no menu-close patch is included — the close was re-tested live
+   with real taps and works. See FIX-NOTES.md for the full diagnosis.
+   ===================================================================== */
+
+/* "Menu" and "Pages" buttons measured 74x41 / 75x41 — pad to 44px. */
+.menu-btn{min-height:44px}
+
+/* Sidebar close (X) button measured 40x40 — pad to 44x44. */
+.side-close{min-width:44px;min-height:44px}
+
+/* Footer column links have min-height:32px in the base CSS
+   (measured 32px tall) — pad to the 44px tap standard. */
+footer a{min-height:44px}

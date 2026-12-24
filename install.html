@@ -27,8 +27,64 @@
   .gold{color:#b57f00;font-weight:700}
   @media (prefers-color-scheme: dark){ .gold{color:var(--gold-bright)} }
 </style>
+<style>/* ===== Sign-up gate (added 2026-12-24) ===== */
+html.gate-locked body>*:not(#gate-overlay){display:none!important}
+#gate-overlay{display:none}
+html.gate-locked #gate-overlay{display:flex}
+#gate-overlay{position:fixed;inset:0;z-index:9999;align-items:flex-start;justify-content:center;overflow:auto;background:var(--bg,#f6f3fb);padding:22px 14px 40px}
+.gate-card{width:100%;max-width:430px;background:var(--surface,#fff);border:1px solid var(--line,#e3dcf2);border-radius:18px;padding:26px 22px;box-shadow:0 14px 34px rgba(42,10,71,.25)}
+.gate-card h1{font-size:1.55rem;margin:8px 0 6px;line-height:1.2}
+.gate-card label{display:block;font-weight:700;margin:14px 0 6px;font-size:.95rem}
+.gate-card input,.gate-card select{width:100%;min-height:48px;padding:11px 12px;border:1px solid var(--line,#e3dcf2);border-radius:12px;font-size:16px;background:var(--surface,#fff);color:var(--ink,#1d1430)}
+.gate-card .gate-btn{width:100%;margin-top:18px}
+.gate-msg{min-height:1.3em;margin:12px 0 0;font-weight:700}
+.gate-msg.err{color:#b3261e}
+.gate-msg.ok{color:#1d7a3a}
+.gate-switch{margin:16px 0 0;text-align:center}
+.gate-switch button{background:none;border:0;color:inherit;font:inherit;font-weight:800;text-decoration:underline;cursor:pointer;min-height:48px;padding:6px 10px}
+.gate-badge{display:inline-block;background:var(--plum,#3b1163);color:#fff;font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 14px;border-radius:999px}
+
+.gate-card .btn{display:block;text-align:center;background:#f5b921;color:#1d1430;text-decoration:none;font-weight:800;padding:14px 18px;border-radius:12px;border:0;font-size:1rem;cursor:pointer}
+</style>
+<script>if(!localStorage.getItem("steppers320_signedin")){document.documentElement.className+=" gate-locked";}</script>
 </head>
 <body>
+
+<div id="gate-overlay" role="dialog" aria-label="Sign up or sign in to 320 Steppers">
+  <div class="gate-card">
+    <span class="gate-badge">320 Steppers</span>
+    <form id="gate-signup-form">
+      <h1>Create your free account</h1>
+      <p style="margin:0">A free account is required to open the 320 Steppers app. Sign up once on this device — joining is free. You never pay to get in.</p>
+      <label for="gate-name">Name</label>
+      <input id="gate-name" type="text" autocomplete="name" required />
+      <label for="gate-email">Email</label>
+      <input id="gate-email" type="email" autocomplete="email" required />
+      <label for="gate-pass">Password</label>
+      <input id="gate-pass" type="password" autocomplete="new-password" required />
+      <label for="gate-plan">Plan</label>
+      <select id="gate-plan" required>
+        <option value="Free Member">Free Member — Free</option>
+        <option value="App Access — $1.99">App Access — $1.99</option>
+      </select>
+      <button class="btn btn-gold gate-btn" type="submit">Sign Up — Free</button>
+      <p class="gate-msg" id="gate-signup-msg" role="status"></p>
+      <p class="gate-switch">Already have an account? <button type="button" id="gate-to-signin">Sign In</button></p>
+    </form>
+    <form id="gate-signin-form" hidden>
+      <h1>Sign in</h1>
+      <p style="margin:0">Welcome back — sign in with the account you made on this device.</p>
+      <label for="gate-in-email">Email</label>
+      <input id="gate-in-email" type="email" autocomplete="email" required />
+      <label for="gate-in-pass">Password</label>
+      <input id="gate-in-pass" type="password" autocomplete="current-password" required />
+      <button class="btn btn-gold gate-btn" type="submit">Sign In</button>
+      <p class="gate-msg" id="gate-signin-msg" role="status"></p>
+      <p class="gate-switch">New here? <button type="button" id="gate-to-signup">Sign Up — Free</button></p>
+    </form>
+  </div>
+</div>
+
   <main class="wrap">
     <span class="badge">320 Steppers</span>
     <h1>Get the 320 Steppers App</h1>
@@ -58,5 +114,6 @@
 
     <p class="fine">320 Steppers &#183; OMNI-PRESENT SOLUTIONS, INC &#183; <span class="gold">Marching with purpose since day one.</span></p>
   </main>
+<script src="gate.js"></script>
 </body>
 </html>

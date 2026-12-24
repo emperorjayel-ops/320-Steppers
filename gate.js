@@ -1,7 +1,7 @@
 
 (function(){
   "use strict";
-  var ACCT="steppers320_account", SESSION="steppers320_signedin";
+  var ACCT="ninacenter_account", SESSION="ninacenter_signedin";
   function acct(){ try{ return JSON.parse(localStorage.getItem(ACCT)||"null"); }catch(e){ return null; } }
   function signedIn(){ return !!localStorage.getItem(SESSION); }
   function lock(){ document.documentElement.classList.add("gate-locked"); }

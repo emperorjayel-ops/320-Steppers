@@ -242,10 +242,10 @@
 
         /* ---------- Activities ---------- */
         var activities = [
-          { id:"watch-video", name:"Watch a 320 Steppers video", desc:"Watch one team performance or story video all the way through, right in the app.", mins:"About 5 min", credits:50, cash:0, band:"Quick" },
+          { id:"watch-video", name:"Watch a Nina Center video", desc:"Watch one team performance or story video all the way through, right in the app.", mins:"About 5 min", credits:50, cash:0, band:"Quick" },
           { id:"comment", name:"Comment with encouragement", desc:"Leave a real, kind comment on a Steppers post — the girls read these.", mins:"About 5 min", credits:50, cash:0, band:"Quick" },
           { id:"rate-apps", name:"Rate the family apps", desc:"Download one family app and leave an honest star rating and review.", mins:"About 5 min", credits:50, cash:0, band:"Quick" },
-          { id:"post-program", name:"Post the program", desc:"Share a 320 Steppers program post to your own page or story.", mins:"About 5 min", credits:50, cash:0, band:"Quick" },
+          { id:"post-program", name:"Post the program", desc:"Share a Nina Center program post to your own page or story.", mins:"About 5 min", credits:50, cash:0, band:"Quick" },
           { id:"quiz", name:"Scholarship quiz", desc:"Take the short in-app quiz on how the family scholarships work.", mins:"About 5 min", credits:50, cash:0, band:"Quick" },
           { id:"learn-story", name:"Learn the 320 story", desc:"Complete the lesson on Bron's story, the Fallen Soldiers, and the non-violence commitments.", mins:"15–30 min", credits:100, cash:0, band:"Standard" },
           { id:"autism-training", name:"Autism awareness training", desc:"Finish the Everybody Wins module: what autism is and is not, and how inclusive events are run.", mins:"15–30 min", credits:100, cash:0, band:"Standard" },
@@ -365,7 +365,7 @@
           if (empty) empty.style.display = state.certificates.length ? "none" : "block";
           state.certificates.forEach(function(c){
             var li = document.createElement("li");
-            li.innerHTML = "<span class='rid'></span> — <strong>Certificate of Appreciation</strong><br />For sponsoring <span class='cchild'></span> into a 320 Steppers scholarship program · Issued to <span class='cby'></span> · Recorded in Traniece&rsquo;s back office";
+            li.innerHTML = "<span class='rid'></span> — <strong>Certificate of Appreciation</strong><br />For sponsoring <span class='cchild'></span> into a Nina Center scholarship program · Issued to <span class='cby'></span> · Recorded in Traniece&rsquo;s back office";
             li.querySelector(".rid").textContent = c.no;
             li.querySelector(".cchild").textContent = c.child;
             li.querySelector(".cby").textContent = c.by;
@@ -380,7 +380,7 @@
              at every level. It shows in the member's account and is counted in the back office. */
           var childInput = $("sponsor-child");
           var childName = childInput ? childInput.value.replace(/^\s+|\s+$/g, "") : "";
-          if (!childName) childName = "a child of the 320 Steppers";
+          if (!childName) childName = "a child of the Nina Center";
           state.certSeq += 1;
           var certNo = "320-CERT-" + ("000" + state.certSeq).slice(-4);
           var certBy = state.memberName || "You (this visit)";
@@ -437,7 +437,7 @@
           li.querySelector("strong").textContent = cause;
           li.querySelector(".amt-lbl").textContent = "$" + state.donateAmt + " · SoFi-to-SoFi payment";
           $("ledger").insertBefore(li, $("ledger").firstChild);
-          $("letter-body").textContent = "Thank you for giving $" + state.donateAmt + " toward " + cause.toLowerCase() + " for the children of the 320 Steppers — a real payment, sent SoFi to SoFi. Because of your donation, this will happen — and your record " + rid + " will show it when it does.";
+          $("letter-body").textContent = "Thank you for giving $" + state.donateAmt + " toward " + cause.toLowerCase() + " for the children of the Nina Center — a real payment, sent SoFi to SoFi. Because of your donation, this will happen — and your record " + rid + " will show it when it does.";
           $("letter").className = "letter show";
           renderPurse();
           toast("Donation recorded — now send $" + state.donateAmt + " SoFi to SoFi to (478) 352-9749 (" + rid + ")");
@@ -453,16 +453,16 @@
             value:"Your own TV and radio station, reaching 134 countries",
             desc:"A scholarship-scale opportunity for adults ready to build something of their own: your own station on Dominion Network, training included, your content and masters stay yours. Established creators with a large genuine audience and real viewership may qualify for waived entry — ask through the application.",
             req:["Bring your work and your audience","Complete partner training","Run your station under the PG-13 family standard"] },
-          { name:"Stop the Violence — Fallen Soldiers Track", from:"320 Steppers", cat:"320", ages:"Children & families, from anywhere",
-            value:"A 320 Steppers scholarship track",
+          { name:"Stop the Violence — Fallen Soldiers Track", from:"Nina Center", cat:"320", ages:"Children & families, from anywhere",
+            value:"A Nina Center scholarship track",
             desc:"Traniece's anti-gun-violence track: learn the 320 story, earn certification, stand up locally, and carry the message — with memorial plaques presented to families who have lost someone. Training and service build your scholarship file.",
             req:["Guardian sign-off for children","Complete the story & stance training","Take part in local observances and events"] },
-          { name:"Everybody Wins — Autism Awareness Track", from:"320 Steppers", cat:"320", ages:"Children with autism & their families",
-            value:"A 320 Steppers scholarship track",
+          { name:"Everybody Wins — Autism Awareness Track", from:"Nina Center", cat:"320", ages:"Children with autism & their families",
+            value:"A Nina Center scholarship track",
             desc:"The inclusion track built on Prom 2022: awareness training for families and young mentors, autism-aware events where every participant receives an award, and trained buddies for every child. The guardian is a full participant here, not just a signature.",
             req:["Guardian-led throughout","Complete awareness training","Take part in Everybody Wins events"] },
-          { name:"320 Steppers — Channel Track", from:"320 Steppers · Dominion Network", cat:"320", ages:"Girls 4–18 & their families",
-            value:"A 320 Steppers scholarship track",
+          { name:"Nina Center — Channel Track", from:"Nina Center · Dominion Network", cat:"320", ages:"Girls 4–18 & their families",
+            value:"A Nina Center scholarship track",
             desc:"Join the team through the program: training, homework expectations, fitness, and performance readiness on Traniece's ladder — and appear on her Dominion channel as you earn your place. Your training record and channel standing build your scholarship file.",
             req:["Guardian sign-off and consent","Climb the training ladder","Earn your place on the channel"] }
         ];
@@ -471,7 +471,7 @@
           var o = document.createElement("option"); o.value = s.name; o.textContent = s.name + " — " + s.from;
           scholSel.appendChild(o);
         });
-        ["320 Steppers — Stop the Violence: Fallen Soldiers Track","320 Steppers — Everybody Wins: Autism Awareness Track","320 Steppers — Channel Track"].forEach(function(n){
+        ["Nina Center — Stop the Violence: Fallen Soldiers Track","Nina Center — Everybody Wins: Autism Awareness Track","Nina Center — Channel Track"].forEach(function(n){
           var exists = false;
           for (var oi = 0; oi < scholSel.options.length; oi++) if (scholSel.options[oi].value === n) exists = true;
           if (!exists){ var o = document.createElement("option"); o.value = n; o.textContent = n; scholSel.appendChild(o); }
@@ -533,13 +533,13 @@
           storiesEl.appendChild(d);
         });
         var feedPosts = [
-          { name:"Traniece Porter", meta:"Head of 320 Steppers · Warner Robins", type:"Update", img:"assets/team.jpg",
+          { name:"Traniece Porter", meta:"Head of Nina Center · Warner Robins", type:"Update", img:"assets/team.jpg",
             text:"Family, this is your app now. Post your wins here, lift each other up here — and when your content is ready, launch it to my channel on Dominion so the world sees what Warner Robins built. Mentoring first. Dance second. Always.",
             likes:32, comments:[{ who:"Coach Princess", text:"Let's go, ladies! 💜" }, { who:"A Proud Guardian", text:"My daughter has grown so much here. Thank you, Traniece." }] },
           { name:"Traniece Porter", meta:"Fallen Soldiers Track", type:"Event", img:"assets/shirt.jpg",
             text:"Stop the Violence. Every name on the Fallen Soldiers shirt was somebody's whole world. Our girls carry this message into every room they enter — that's the work, and it counts toward your scholarship file.",
             likes:47, comments:[{ who:"Team Mom", text:"Bron's name will never be forgotten. 320 forever." }] },
-          { name:"320 Steppers", meta:"Everybody Wins Track", type:"Event", img:"assets/prom.jpg",
+          { name:"Nina Center", meta:"Everybody Wins Track", type:"Event", img:"assets/prom.jpg",
             text:"Everybody Wins isn't a slogan — at our prom, every single participant receives an award. Families: awareness training for the next prom is open on the activity board.",
             likes:28, comments:[{ who:"Guardian of a Winner", text:"My son still sleeps with his award by the bed. Everybody really does win." }] }
         ];
@@ -635,7 +635,7 @@
           var name = $("post-name").value.replace(/^\s+|\s+$/g, "") || "A 320 Member";
           var text = $("post-text").value.replace(/^\s+|\s+$/g, "");
           if (!text){ toast("Write something first — your community wants to hear it."); return; }
-          var p = { name:name, meta:"320 Steppers Member · Just now", type:state.postType, text:text, likes:0, comments:[] };
+          var p = { name:name, meta:"Nina Center Member · Just now", type:state.postType, text:text, likes:0, comments:[] };
           feedEl.insertBefore(buildPost(p, true), feedEl.firstChild);
           $("post-text").value = "";
           earnCredits(50, "community post");
@@ -644,7 +644,7 @@
 
         /* ---------- Connect: members + texting ---------- */
         var members = [
-          { name:"Traniece Porter", role:"Head of 320 Steppers · Founder", img:"assets/traniece.jpg", seed:"Welcome to 320 Steppers, family. I'm Traniece — mentoring first, dance second. Tell me what you and your girls need." },
+          { name:"Traniece Porter", role:"Head of Nina Center · Founder", img:"assets/traniece.jpg", seed:"Welcome to Nina Center, family. I'm Traniece — mentoring first, dance second. Tell me what you and your girls need." },
           { name:"Princess Heath-Dawson", role:"Head Coach · DJDS / Triple D", ini:true, seed:"Hey! Coach Princess here. Practice questions, choreography, schedules — ask me here." },
           { name:"Howard Jordan", role:"Fitness Coach · NeveRest Academy", ini:true, seed:"Coach Howard. Fitness training for the team runs through me — let's get stronger together." },
           { name:"Antonio Marshall", role:"Fitness Coach · NeveRest Academy", ini:true, seed:"Coach Antonio here. Conditioning, stretching, staying ready — message me." },
@@ -694,9 +694,9 @@
 
         /* ---------- Connections: family apps ---------- */
         var familyApps = [
-          { name:"320 Steppers", desc:"You are here — Traniece Porter's scholarship tracks, community, and channel launching pad.", here:true },
+          { name:"Nina Center", desc:"You are here — Traniece Porter's scholarship tracks, community, and channel launching pad.", here:true },
           { name:"Dominion Network", desc:"The family's broadcast network — TV and radio in 134 countries. Where 320 content launches, and where the big scholarships live." },
-          { name:"HIIYAH", desc:"The family's communications app. 320 Steppers texting, voice, video, and live run on HIIYAH's WebRTC-over-Jitsi protocols." },
+          { name:"HIIYAH", desc:"The family's communications app. Nina Center texting, voice, video, and live run on HIIYAH's WebRTC-over-Jitsi protocols." },
           { name:"PMI God's Eye", desc:"The device, the test, and the community — home of the $20,000 God's Eye Scholarship." },
           { name:"OPS Juniors", desc:"For ages 4–13: the Blockchain and Mindset books and the activity game — where the youngest scholars start." },
           { name:"FinSwap", desc:"Financial literacy and your own self-custody wallet — the apps track for generating funds and building savings." },
@@ -734,7 +734,7 @@
           renderMembership();
           if (typeof renderBackOffice === "function") renderBackOffice();
           if (typeof renderWatchGate === "function") renderWatchGate();
-          toast("Membership open — you are a Silver member. Welcome to 320 Steppers.");
+          toast("Membership open — you are a Silver member. Welcome to Nina Center.");
         });
 
         /* ---------- Application form ---------- */
@@ -767,11 +767,11 @@
           state.applications += 1;
           if (typeof renderBackOffice === "function") renderBackOffice();
           showMsg("Application started for " + name + " — " + scholSel.value + ". It joins the program's review queue, where applications are sorted for approval under Traniece's team. Download your summary below to keep your copy.", true);
-          toast("Free application submitted — welcome to 320 Steppers.");
+          toast("Free application submitted — welcome to Nina Center.");
         });
         if($("dl-summary"))$("dl-summary").addEventListener("click", function(){
           var a = state.lastApplication; if (!a) return;
-          var text = "320 STEPPERS — SCHOLARSHIP APPLICATION SUMMARY\n" +
+          var text = "NINA CENTER — SCHOLARSHIP APPLICATION SUMMARY\n" +
             "==============================================\n" +
             "Participant: " + a.name + " (age " + a.age + ")\n" +
             "Contact: " + a.contact + "\n" +
@@ -780,7 +780,7 @@
             "Guardian sign-off (typed signature): " + a.sign + "\n\n" +
             "Statement of purpose:\n" + a.statement + "\n\n" +
             "Joining is free. Scholarships are earned and judged on merit.\n" +
-            "320 Steppers · Headed by Traniece Porter · Warner Robins, Georgia\n" +
+            "Nina Center · Headed by Traniece Porter · Warner Robins, Georgia\n" +
             "An Omni-Present Solutions family app\n";
           var blob = new Blob([text], { type:"text/plain" });
           var url = URL.createObjectURL(blob);
@@ -866,7 +866,7 @@
 
         /* ---------- Administrator: her content + schedule ---------- */
         var adminItems = [
-          { title:"320 Steppers — Team Introduction", kind:"TV", img:"assets/team.jpg", note:"The team's welcome piece for the channel — who the Steppers are and what 320 means." },
+          { title:"Nina Center — Team Introduction", kind:"TV", img:"assets/team.jpg", note:"The team's welcome piece for the channel — who the Steppers are and what 320 means." },
           { title:"Stop the Violence — Traniece's Message", kind:"TV", img:"assets/shirt.jpg", note:"Her anti-gun-violence message and the Fallen Soldiers story, told by Traniece." },
           { title:"Everybody Wins — Prom Highlights", kind:"TV", img:"assets/prom.jpg", note:"Prom highlights from Autism Awareness Month — every participant received an award." },
           { title:"Prepare for the Unexpected — Radio Talk", kind:"Radio", img:"", note:"Traniece's motto as a radio talk segment for Dominion Radio." },
@@ -1096,8 +1096,8 @@
           }
           if (/draft|reply|thank|letter|message/.test(q)){
             var last = state.donations[state.donations.length - 1];
-            if (last) return "Here's a draft for your approval — nothing sends until you say so: \"Thank you for standing with the 320 Steppers. Your $" + last.amt + " donation toward " + last.cause.toLowerCase() + " is on the record (" + last.rid + "), and the children will sign your letter of appreciation themselves. — Traniece\" Want it warmer, shorter, or with a practice update added?";
-            return "Here's a draft for your approval — nothing sends until you say so: \"Family, thank you for standing with the 320 Steppers. Mentoring first, dance second — and because of you, our girls keep stepping. — Traniece\" Tell me who it's for and I'll shape it to them.";
+            if (last) return "Here's a draft for your approval — nothing sends until you say so: \"Thank you for standing with the Nina Center. Your $" + last.amt + " donation toward " + last.cause.toLowerCase() + " is on the record (" + last.rid + "), and the children will sign your letter of appreciation themselves. — Traniece\" Want it warmer, shorter, or with a practice update added?";
+            return "Here's a draft for your approval — nothing sends until you say so: \"Family, thank you for standing with the Nina Center. Mentoring first, dance second — and because of you, our girls keep stepping. — Traniece\" Tell me who it's for and I'll shape it to them.";
           }
           if (/attention|need|next|should i|to do/.test(q)){
             var bits = [];
@@ -1111,7 +1111,7 @@
             return "Your channel lives in your Administrator — the gold door at the top of this office. There you edit your own content and set play times for your TV channel and your radio. So far " + schedule.length + " play time(s) are set. It opens your channel only — not the whole Dominion Network.";
           }
           if (/alonde|homeless|blanket|feeding/.test(q)){
-            return "Alonde's program, Traniece: your daughter feeds the homeless through 320 Steppers — hamburgers and hot dogs served fresh at her feeding days, and warm blankets for neighbors to take along. Her spotlight is live on her own page in the app, her full Q&A sheet is on the Questions page, her program sponsor levels ($25 / $50 / $100 / $250+) are on her page, a copy-ready donate message is on the Promote page, and her two free community feedings — Wed Dec 9, 6–8 PM at The Department Venues in Warner Robins, and Fri Dec 11, 6–8 PM at The Community Center in Pineview — lead the Events board with free enrollment. Donations for her program are recorded on the Donate page, SoFi to SoFi.";
+            return "Alonde's program, Traniece: your daughter feeds the homeless through Nina Center — hamburgers and hot dogs served fresh at her feeding days, and warm blankets for neighbors to take along. Her spotlight is live on her own page in the app, her full Q&A sheet is on the Questions page, her program sponsor levels ($25 / $50 / $100 / $250+) are on her page, a copy-ready donate message is on the Promote page, and her two free community feedings — Wed Dec 9, 6–8 PM at The Department Venues in Warner Robins, and Fri Dec 11, 6–8 PM at The Community Center in Pineview — lead the Events board with free enrollment. Donations for her program are recorded on the Donate page, SoFi to SoFi.";
           }
           if (/sponsor|certificate/.test(q)){
             return "Sponsorship runs on activities, never cash and never votes: " + state.sponsored + " child(ren) sponsored so far by activities, at 300 credits each — and credits do nothing else. Every sponsorship issues a certificate of appreciation naming the child: " + state.certificates.length + " certificate(s) issued so far, each listed in the sponsor's member account and counted right here in your back office. Uniforms, trips, and every other cause are donations: real payments sent SoFi to SoFi. Every activity a guardian finishes is in your back office by name.";
@@ -1201,7 +1201,7 @@
         }
         /* destination matcher: turns "take me to…" / "where is…" into a page */
         function destFor(q){
-          if (/homeless|feed(ing)? the|blanket/.test(q)) return { say: "Alonde's program feeds the homeless — hamburgers, hot dogs, and warm blankets, through 320 Steppers. Donations are recorded on the Donate page. Tap below and I'll take you there.", links: [DONATE_LINK, navTo("See Her Spotlight", "alonde")] };
+          if (/homeless|feed(ing)? the|blanket/.test(q)) return { say: "Alonde's program feeds the homeless — hamburgers, hot dogs, and warm blankets, through Nina Center. Donations are recorded on the Donate page. Tap below and I'll take you there.", links: [DONATE_LINK, navTo("See Her Spotlight", "alonde")] };
           if (/rall(y|ies)|feeding|community meal/.test(q)) return { say: "Alonde's free community feedings lead the Events & Tickets board — tap below and I'll take you right to them. Enroll free on either one to save your place.", links: [navTo("Take Me to the Feedings", "events", null, true)] };
           if (/scholarship/.test(q)) return { say: "The Dominion TV and radio scholarships live on one board here — with Traniece's three tracks. Tap below and I'll take you straight there.", links: [navTo("Take Me to Scholarships", "scholarships", null, true), navTo("Start the Free Application", "apply")] };
           if (/apply|application|enroll in/.test(q)) return { say: "One free application starts any scholarship or track — for a child, the guardian fills it in and signs off. Tap below and I'll take you to it.", links: [navTo("Take Me to the Application", "apply", null, true)] };
@@ -1213,7 +1213,7 @@
           if (/tutorial|guide|how (do|to) use|show me around|tour/.test(q)) return { say: "The Tutorial walks the whole app step by step, and every topic ends with the button to that page. Tap below and I'll take you.", links: [navTo("Take Me to the Tutorial", "tutorial", null, true)] };
           if (/story|traniece|bron|who is she/.test(q)) return { say: "Her Story is Traniece's page — Bron, March 20, and how a mentoring dance team became a movement. Tap below and I'll take you.", links: [navTo("Take Me to Her Story", "story", null, true)] };
           if (/faq|question|answers/.test(q)) return { say: "The Questions page has the straight answers families ask — costs, credits vs. money, sponsorship, donations, and Alonde's whole program Q&A. Tap below and I'll take you.", links: [navTo("Take Me to Questions", "faq", null, true)] };
-          if (/download|install|home screen|get the app/.test(q)) return { say: "Get the App has the Android and iPhone steps for putting 320 Steppers on your home screen. Tap below and I'll take you.", links: [navTo("Take Me to Get the App", "download", null, true)] };
+          if (/download|install|home screen|get the app/.test(q)) return { say: "Get the App has the Android and iPhone steps for putting Nina Center on your home screen. Tap below and I'll take you.", links: [navTo("Take Me to Get the App", "download", null, true)] };
           if (/connect|call|text|message|live/.test(q)) return { say: "Connect is where members text and open voice, video, and live rooms. Tap below and I'll take you.", links: [navTo("Take Me to Connect", "connect", null, true)] };
           if (/community|studio|podcast|launch|dominion/.test(q)) return { say: "Community & Studio is where members post, cut podcasts, and launch content to Traniece's Dominion channel. Tap below and I'll take you.", links: [navTo("Take Me to Community & Studio", "community", null, true)] };
           if (/agreement|terms/.test(q)) return { say: "The sign-up agreement holds every term in one place — levels, perks, and all the money terms. Tap below and I'll take you.", links: [navTo("Take Me to the Agreement", "agreement", null, true)] };
@@ -1236,7 +1236,7 @@
             return { t: "Tell me where you're headed and I'll take you straight there — or tap any of these:", links: [DONATE_LINK, navTo("Join Free", "membership"), navTo("🎓 Scholarships", "scholarships"), navTo("Activities & Credits", "activities"), navTo("Sponsor & Donate", "give"), navTo("Events & Tickets", "events"), navTo("Tutorial — Find Everything", "tutorial")] };
           }
           if (/alonde|homeless|blanket/.test(q)){
-            return { t: "Alonde Hylton is Coach Shaky's daughter — and she leads a program of her own through 320 Steppers: feeding the homeless. At her feeding days she serves hamburgers and hot dogs to neighbors in need and gives out warm blankets to take along. The program runs on donations, recorded on the Donate page. Tap a button below and I'll take you straight to her spotlight, the Donate page, her feedings, or Sponsor & Donate.", links: [DONATE_LINK, navTo("Her Spotlight", "alonde"), navTo("Her Free Feedings", "events"), navTo("Sponsor & Donate", "give")] };
+            return { t: "Alonde Hylton is Coach Shaky's daughter — and she leads a program of her own through Nina Center: feeding the homeless. At her feeding days she serves hamburgers and hot dogs to neighbors in need and gives out warm blankets to take along. The program runs on donations, recorded on the Donate page. Tap a button below and I'll take you straight to her spotlight, the Donate page, her feedings, or Sponsor & Donate.", links: [DONATE_LINK, navTo("Her Spotlight", "alonde"), navTo("Her Free Feedings", "events"), navTo("Sponsor & Donate", "give")] };
           }
           if (/rally|rallies|hot dog|hamburger|wamaz|pineview|department venues|feeding/.test(q)){
             return { t: "Alonde's free community feedings serve hamburgers and hot dogs to neighbors in need, with warm blankets to take along. Wednesday, December 9, 6–8 PM at The Department Venues, 830 N. Houston, Warner Robins, GA 31093. And Friday, December 11, 6–8 PM at The Community Center, Pineview, GA. Both feedings lead the Events & Tickets board — tap below, I'll take you there, and tap Enroll Free on either one to save your place.", links: [navTo("Take Me to the Feedings", "events", null, true)] };
@@ -1266,7 +1266,7 @@
             return { t: "Children join from anywhere, and a child participates only with a parent or guardian's sign-off — the guardian leads the application, holds the accounts, supervises, and can withdraw the child at any time. The application is where it starts — tap below and I'll take you.", links: [navTo("Take Me to the Application", "apply", null, true), navTo("Questions for Families", "faq")] };
           }
           if (/traniece|320|bron|story|who/.test(q)){
-            return { t: "320 Steppers is Traniece Porter's mentoring dance team in Warner Robins, Georgia — mentoring first, dance second. She founded it for her brother Bron: 320 is his date, March 20. Her motto for the girls: prepare for the unexpected. Her full story is on its own page — tap below and I'll take you.", links: [navTo("Take Me to Her Story", "story", null, true)] };
+            return { t: "Nina Center is Traniece Porter's mentoring dance team in Warner Robins, Georgia — mentoring first, dance second. She founded it for her brother Bron: 320 is his date, March 20. Her motto for the girls: prepare for the unexpected. Her full story is on its own page — tap below and I'll take you.", links: [navTo("Take Me to Her Story", "story", null, true)] };
           }
           if (/ticket|christmas ball|father daughter|car show|workshop|\bprom\b|event/.test(q)){
             return { t: "Events live on the Events & Tickets board — and right now two free community feedings with Alonde lead it: Wednesday, December 9 in Warner Robins and Friday, December 11 in Pineview, both 6–8 PM, free for everyone. Traniece's season events — the Sisterhood Christmas Ball, the Father Daughter Dance, the Everybody Wins autism-awareness prom, the car show, and the dance workshops — each have their own ticket page. Tickets are real-money purchases, never credits: record yours in the app, it is written to her back office, and you send the payment from your SoFi to the program's SoFi — the sending itself is handled offline, outside the app. Tap below and I'll take you to the board.", links: [navTo("Take Me to Events & Tickets", "events", null, true)] };
@@ -1279,7 +1279,7 @@
           }
           return { t: "I can take you anywhere in the public program: scholarships, joining free, activities and credits, sponsoring a child, donations, getting the app — and Alonde's homeless program: her spotlight, her two free feedings, and how to donate to it. Just tell me where you're headed, or tap one of these:", links: [DONATE_LINK, navTo("🎓 Scholarships", "scholarships"), navTo("Join Free", "membership"), navTo("Activities & Credits", "activities"), navTo("Tutorial — Find Everything", "tutorial")] };
         }
-        pubSay("her", "Welcome to 320 Steppers — I'm the Goddess, and my job here is getting you where you're going. Tell me what you came for — donating to Alonde's homeless program, joining free, scholarships, activities, sponsoring a child — and I'll answer with a button that takes you straight there. Or tap a destination up top and skip the typing.", [DONATE_LINK, navTo("Join Free", "membership"), navTo("🎓 Scholarships", "scholarships"), navTo("Activities & Credits", "activities")]);
+        pubSay("her", "Welcome to Nina Center — I'm the Goddess, and my job here is getting you where you're going. Tell me what you came for — donating to Alonde's homeless program, joining free, scholarships, activities, sponsoring a child — and I'll answer with a button that takes you straight there. Or tap a destination up top and skip the typing.", [DONATE_LINK, navTo("Join Free", "membership"), navTo("🎓 Scholarships", "scholarships"), navTo("Activities & Credits", "activities")]);
         if($("goddess-fab"))$("goddess-fab").addEventListener("click", function(){
           var pop = $("goddess-pop");
           pop.className = pop.className.indexOf("show") > -1 ? "" : "show";
@@ -1353,7 +1353,7 @@
             paintStars();
             $("rate-msg").innerHTML = "";
             var strong = document.createElement("strong");
-            strong.textContent = "You rated 320 Steppers " + myRating + " of 5 stars.";
+            strong.textContent = "You rated Nina Center " + myRating + " of 5 stars.";
             $("rate-msg").appendChild(strong);
             $("rate-msg").appendChild(document.createTextNode(" Thank you — ratings like yours are how families find Traniece, and how her platform grows."));
             if (!ratingPaid){ ratingPaid = true; earnCredits(50, "rating the app"); }
@@ -1365,12 +1365,12 @@
         var ticketEvents = [
           { slug:"rally-war", name:"Alonde's Community Feeding — Warner Robins", img:"assets/alonde.jpg",
             alt:"Alonde Hylton feeding the community — free hamburgers and hot dogs, and warm blankets for neighbors in need",
-            blurb:"A free community feeding with Alonde Hylton and the 320 Steppers — free hamburgers and hot dogs for everyone, and warm blankets for neighbors in need. Come eat, come serve, come be part of her program.",
+            blurb:"A free community feeding with Alonde Hylton and the Nina Center — free hamburgers and hot dogs for everyone, and warm blankets for neighbors in need. Come eat, come serve, come be part of her program.",
             detail:"Wednesday, December 9, 2026 · 6–8 PM · The Department Venues, 830 N. Houston, Warner Robins, GA 31093 · Free for everyone",
             types:[{ label:"Free Community Feeding — Save My Place", price:0 }] },
           { slug:"rally-pineview", name:"Alonde's Community Feeding — Pineview", img:"assets/alonde.jpg",
             alt:"Alonde Hylton feeding the community — free hamburgers and hot dogs, and warm blankets for neighbors in need",
-            blurb:"The second free community feeding in Alonde's program — free hamburgers and hot dogs for everyone, and warm blankets for neighbors in need, served by Alonde and the 320 Steppers.",
+            blurb:"The second free community feeding in Alonde's program — free hamburgers and hot dogs for everyone, and warm blankets for neighbors in need, served by Alonde and the Nina Center.",
             detail:"Friday, December 11, 2026 · 6–8 PM · The Community Center, Pineview, GA · Free for everyone",
             types:[{ label:"Free Community Feeding — Save My Place", price:0 }] },
           { slug:"ball", name:"Sisterhood Christmas Ball", img:"assets/ball.jpg",
@@ -1379,7 +1379,7 @@
             detail:"A fixture of her season — the next date is announced on her channel and in the Community.",
             types:[{ label:"General Admission", price:25 }, { label:"VIP Sister Table Seat", price:50 }] },
           { slug:"father-daughter", name:"Father Daughter Dance", img:"assets/father-daughter.jpg",
-            alt:"Father Daughter Dance flyer — 320 Steppers presents, June 5th, best-dressed dad and daughter awards per age group",
+            alt:"Father Daughter Dance flyer — Nina Center presents, June 5th, best-dressed dad and daughter awards per age group",
             blurb:"Dads and daughters, dressed their best — with best-dressed awards for dad-and-daughter pairs in every age group. Hosted by Klassy Ladez.",
             detail:"A fixture of her season — the next date is announced on her channel and in the Community.",
             types:[{ label:"Dad & Daughter Pair", price:30 }, { label:"Each Additional Daughter", price:10 }] },
@@ -1388,13 +1388,13 @@
             blurb:"The prom where everybody wins: children with autism are the honored guests, and every single participant receives an award — nobody goes home a loser. Honored guests attend free with their guardian.",
             detail:"Held for Autism Awareness Month — the next date is announced on her channel and in the Community.",
             types:[{ label:"Honored Guest — Child with Autism (with Guardian)", price:0 }, { label:"Family & Supporter Ticket", price:15 }] },
-          { slug:"car-show", name:"320 Steppers Car Show", img:"assets/carshow.jpg",
+          { slug:"car-show", name:"Nina Center Car Show", img:"assets/carshow.jpg",
             alt:"Car Show flyer — July 24, CEO Traneice Porter, Boss Ryders and Boss Ryders Elite, Changin Lanez, and Dem Jeep Girls checking in",
             blurb:"Her car show with the local clubs — Boss Ryders and Boss Ryders Elite, Changin' Lanez, and Dem Jeep Girls checking in. Show your car, or come see the best of the county.",
             detail:"A fixture of her season — the next date is announced on her channel and in the Community.",
             types:[{ label:"Spectator", price:10 }, { label:"Show Car Entry", price:25 }] },
           { slug:"workshops", name:"Dance Workshops", img:"assets/workshop.jpg",
-            alt:"Dance Workshop flyer — hosted by 320 Steppers, CEO Traniece Porter, July 23–25, with professional choreographers Mike Damont and Fendii",
+            alt:"Dance Workshop flyer — hosted by Nina Center, CEO Traniece Porter, July 23–25, with professional choreographers Mike Damont and Fendii",
             blurb:"Dance workshops with professional choreographers — full days of classes, a meal and a snack for every dancer, and training that counts on the girls' ladder.",
             detail:"A fixture of her season — the next dates are announced on her channel and in the Community.",
             types:[{ label:"Single Day Pass", price:30 }, { label:"Both Days Pass", price:50 }] }
@@ -1649,7 +1649,7 @@
             msg.textContent = "Give the event a name and a date & time — that's what the board shows first.";
             msg.className = "form-msg err"; return;
           }
-          state.postedEvents.push({ name:name, when:when, where:$("pe-where").value.replace(/^\s+|\s+$/g, ""), about:$("pe-about").value.replace(/^\s+|\s+$/g, "") || "A new 320 Steppers event — posted by Coach Shaky.", img:$("pe-photo").value });
+          state.postedEvents.push({ name:name, when:when, where:$("pe-where").value.replace(/^\s+|\s+$/g, ""), about:$("pe-about").value.replace(/^\s+|\s+$/g, "") || "A new Nina Center event — posted by Coach Shaky.", img:$("pe-photo").value });
           msg.textContent = "Posted — “" + name + "” is live on the Events board now, open for enrollment and vendor sign-up.";
           msg.className = "form-msg ok";
           postEventForm.reset();
@@ -1660,9 +1660,9 @@
 
         /* ---------- Watch: members' TikTok-style feed ---------- */
         var FEED = [
-          { type:"video", src:"assets/intro.mp4", poster:"assets/team.jpg", fit:"contain", kind:"Video · The Intro", cap:"The 320 Steppers intro — who we are, what we stand for, and the door we open: scholarships. Welcome to 320. 💜", link:"membership.html", linkText:"Join Free — Become a Member" },
+          { type:"video", src:"assets/intro.mp4", poster:"assets/team.jpg", fit:"contain", kind:"Video · The Intro", cap:"The Nina Center intro — who we are, what we stand for, and the door we open: scholarships. Welcome to 320. 💜", link:"membership.html", linkText:"Join Free — Become a Member" },
           { type:"video", src:"assets/clip-team.mp4", poster:"assets/team.jpg", kind:"Moment · The Team", cap:"The team in black and gold. Mentoring first, dance second — in every room we walk into.", link:"story.html", linkText:"Read Her Story" },
-          { type:"photo", src:"assets/alonde.jpg", kind:"★ Alonde · Feeding the Homeless", cap:"Alonde — Coach Shaky's daughter — feeds the homeless through 320 Steppers: hamburgers and hot dogs served with love, and a warm blanket to take along. This is her program, and it runs on donations.", link:"donate.html", linkText:"♥ Donate to Alonde" },
+          { type:"photo", src:"assets/alonde.jpg", kind:"★ Alonde · Feeding the Homeless", cap:"Alonde — Coach Shaky's daughter — feeds the homeless through Nina Center: hamburgers and hot dogs served with love, and a warm blanket to take along. This is her program, and it runs on donations.", link:"donate.html", linkText:"♥ Donate to Alonde" },
           { type:"photo", src:"assets/traniece.jpg", kind:"Photo · Coach Shaky", cap:"“I will never change to fit in — I will be exactly who I am, and the right people will always be by my side.” — Traniece Porter, founder.", link:"story.html", linkText:"Her Story" },
           { type:"video", src:"assets/clip-talladega.mp4", poster:"assets/talladega.jpg", kind:"Moment · Talladega", cap:"October 2, 2022 — a mentoring team from Warner Robins on the main stage at Talladega Superspeedway, ahead of the YellaWood 500.", link:"events.html", linkText:"See Her Events" },
           { type:"photo", src:"assets/prom.jpg", kind:"Photo · Everybody Wins", cap:"Prom 2022, Autism Awareness Month: the honored guests, and every single participant received an award. Nobody goes home a loser.", link:"enroll-prom.html", linkText:"Enroll Free — Everybody Wins Prom" },
@@ -1671,7 +1671,7 @@
           { type:"video", src:"assets/clip-ball.mp4", poster:"assets/ball.jpg", kind:"Moment · The Ball", cap:"The Sisterhood Christmas Ball — sisters, mothers, aunts, and grandmothers from all the surrounding counties, honored together.", link:"enroll-ball.html", linkText:"Enroll Free — Christmas Ball" },
           { type:"photo", src:"assets/carshow.jpg", kind:"Photo · The Car Show", cap:"Boss Ryders, Changin' Lanez, and Dem Jeep Girls in the building. Her events pull the whole car community in.", link:"vendor-car-show.html", linkText:"Vend at the Car Show" },
           { type:"video", src:"assets/clip-shirt.mp4", poster:"assets/shirt.jpg", kind:"Moment · Stop the Violence", cap:"The orange shirt. Ten names on the back of the Fallen Soldiers shirt — including her brother Bron. Say their names.", link:"scholarships.html", linkText:"The Fallen Soldiers Track" },
-          { type:"photo", src:"assets/plaque.jpg", kind:"Photo · For the Families", cap:"The 320 Steppers present engraved memorial plaques to families who have lost someone. This one is for Lakeetha Monique Love.", link:"give.html", linkText:"Sponsor & Donate" },
+          { type:"photo", src:"assets/plaque.jpg", kind:"Photo · For the Families", cap:"The Nina Center present engraved memorial plaques to families who have lost someone. This one is for Lakeetha Monique Love.", link:"give.html", linkText:"Sponsor & Donate" },
           { type:"photo", src:"assets/workshop.jpg", kind:"Photo · The Workshops", cap:"Two days of classes with professional choreographers — and a meal and a snack for every dancer.", link:"enroll-workshops.html", linkText:"Enroll Free — Dance Workshops" }
         ];
         var watchFeedEl = $("watch-feed");
